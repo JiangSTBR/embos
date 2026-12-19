@@ -1,0 +1,1916 @@
+"Project: beken_genie"
+"SDK_DIR: /home/nick/armino/bk_avdk_smp"
+"TARGET: bk7258"
+make bk7258 PROJECT=beken_genie PROJECT_DIR=/home/nick/armino/bk_solution_ai/projects/beken_genie BUILD_DIR=/home/nick/armino/bk_solution_ai/projects/beken_genie/build -C /home/nick/armino/bk_avdk_smp
+make[1]: Entering directory '/home/nick/armino/bk_avdk_smp'
+MAKECMDGOALS is bk7258
+ARMINO_SOC is set to bk7258
+ARMINO_TARGET is set to build
+armino project path=/home/nick/armino/bk_solution_ai/projects/beken_genie
+armino ap path=/home/nick/armino/bk_avdk_smp/ap
+armino cp path=/home/nick/armino/bk_avdk_smp/cp
+armino build path=/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie
+[bk_build_auto_partition.py|INFO] Enter Armino Auto Partition
+[bk_auto_partition|INFO] read parititon table from /home/nick/armino/bk_solution_ai/projects/beken_genie/partitions/bk7258/auto_partitions.csv
+[bk_auto_partition|INFO] save partition csv to /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/partitions.csv
+[bk_auto_partition|INFO] save partition json to /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/partitions.json
+[bk_flash_partiton|INFO] read parititons from /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/partitions.json
+[bk_flash_partiton|INFO] gen partition layout header to /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/partitions_gen.h
+[bk_flash_partiton|INFO] gen package json: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/bk_package.json
+[bk_ota_partition|INFO] read parititons from /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/partitions.json
+[bk_ota_partition|INFO] gen package json: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/bk_ota_partitions.json
+===================== Partitions Table =====================
+Name                              Offset            Size    
+------------------------------------------------------------
+primary_bootloader              0x00000000          68K     
+primary_cp_app                  0x00011000         1428K    
+primary_ap_app                  0x00176000         2924K    
+ota                             0x00451000         3196K    
+usr_config                      0x00770000          60K     
+(unused)                        0x0077f000          492K    
+easyflash                       0x007fa000           8K     
+easyflash_ap                    0x007fc000           8K     
+sys_rf                          0x007fe000           4K     
+sys_net                         0x007ff000           4K     
+============================================================
+[bk_build_ram_regions.py|INFO] Enter Armino Ram Regions Parititons
+[bk_ram_region|INFO] generate ram region header file: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/ram_regions.h
+make[2]: Entering directory '/home/nick/armino/bk_avdk_smp/ap'
+build bk7258_ap
+Changing ARMINO_PATH environment variable to: /home/nick/armino/bk_avdk_smp
+/home/nick/armino/bk_avdk_smp/tools/build_tools/armino:366: DeprecationWarning: 'MultiCommand' is deprecated and will be removed in Click 9.0. Use 'Group' instead.
+  class CLI(click.MultiCommand):
+-- Found Git: /usr/bin/git (found version "2.34.1") 
+-- [32mARMINO_TOOLS_PATH is /home/nick/armino/bk_avdk_smp/tools[m
+-- [32mLIB_HASH IS "41816a55bf53d8fe0b98acac07b58f04"[m
+-- [32mglobal toolchain file: /home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/toolchain-bk7258_ap.cmake[m
+-- The C compiler identification is GNU 10.3.1
+-- The CXX compiler identification is GNU 10.3.1
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- [32mBuilding Beken ARMINO components for target bk7258_ap[m
+-- enter check_verify_env_varible
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/components_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/middleware_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/projects_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/properties_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/extra_kconfigs.in
+warning: ADK_AUTO_TEST_PIPELINE (defined at /home/nick/armino/bk_avdk_smp/ap/components/bk_audio/audio_pipeline/Kconfig:36) has leading or trailing whitespace in its prompt
+warning: ADK_AUTO_TEST_ELEMENT (defined at /home/nick/armino/bk_avdk_smp/ap/components/bk_audio/audio_pipeline/Kconfig:41) has leading or trailing whitespace in its prompt
+warning: ADK_AUTO_TEST_EVENT (defined at /home/nick/armino/bk_avdk_smp/ap/components/bk_audio/audio_pipeline/Kconfig:46) has leading or trailing whitespace in its prompt
+warning: HW_JPEG_DECODE_TASK_PRIORITY (defined at /home/nick/armino/bk_avdk_smp/ap/components/bk_jpeg_decoder/Kconfig:37) has 'help' but empty help text
+warning: DMA_LOGIC_CHAN_CNT (defined at /home/nick/armino/bk_avdk_smp/ap/middleware/driver/general_dma/Kconfig:6) defined with multiple prompts in single location
+warning: DMA_LOGIC_CHAN_ID_MIN (defined at /home/nick/armino/bk_avdk_smp/ap/middleware/driver/general_dma/Kconfig:12) defined with multiple prompts in single location
+warning: DIGLDO_LOW_VOLTAGE_ENABLE (defined at /home/nick/armino/bk_avdk_smp/ap/middleware/driver/pwr_clk/Kconfig:65) has leading or trailing whitespace in its prompt
+warning: default on the choice symbol LFS_THREADSAFE (defined at /home/nick/armino/bk_avdk_smp/ap/components/littlefs/Kconfig:21) will have no effect, as defaults do not affect choice symbols
+Loading defaults file /home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/bk7258_ap.defconfig...
+-- enter check_verify_env_varible
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/demo/beken/usb_host' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_wifi_driver/include' is not a directory.[m
+WARINIG bt_host_exist 1
+WARINIG bt_host_basename libbluetooth_host_dm_dual_ap.a
+-- bk_libs and toolchain version verify success...
+-- enter check_verify_env_varible
+-- [32mInclude directory '/home/nick/armino/bk_solution_ai/projects/beken_genie/main' is not a directory.[m
+-- [32m[Select ld file]: /home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/bk7258_ap_bsp.ld.[m
+-- [32mAdding linker script /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/armino/bk7258_ap/bk7258_ap_out.ld[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_audio/audio_pipeline/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_audio/audio_utils/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_dma2d/include/bk_private' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_draw_osd/include/bk_private' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_network_transfer/bk_network_service/bk_net_tcp_service' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_network_transfer/bk_network_service/bk_net_udp_service' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_network_transfer/bk_network_service/bk_net_cs2_service' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_pm/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_uvc/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_video_player/decode' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/armino/zlib/zlib_v1_3_1' is not a directory.[m
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of off64_t
+-- Check size of off64_t - failed
+-- Looking for fseeko
+-- Looking for fseeko - found
+-- Looking for unistd.h
+-- Looking for unistd.h - found
+CMake Warning (dev) at /home/nick/armino/bk_avdk_smp/ap/components/bk_thirdparty/zlib/zlib_v1_3_1/CMakeLists.txt:175 (add_library):
+  ADD_LIBRARY called with SHARED option but the target platform does not
+  support dynamic linking.  Building a STATIC library instead.  This may lead
+  to problems.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- agora iot sdk:libagora-cjson.a
+-- agora iot sdk:librtsa.a
+-- [32mInclude directory '/home/nick/armino/bk_solution_ai/components/network_transfer/common' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_solution_ai/projects/beken_genie/ap/include' is not a directory.[m
+Check defconfig: /home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/bk7258_ap.defconfig
+-- [32mComponents: VolcEngineRTCLite aac_encoder acc_decoder adc_key aec_algorithm aec_v3_algorithm agc_algorithm agora-iot-sdk ap app array_stream at_server audio_engine audio_pipeline audio_play audio_record audio_utils avdk_utils base64 bk7258_ap bk_adapter bk_app_event bk_asr_service bk_aud_param_ctrl bk_audio_player bk_batt_monitor bk_bluetooth bk_camera bk_cli bk_common bk_countdown bk_display bk_dma2d bk_draw_osd bk_dual_screen_avi_player bk_dvp bk_event bk_factory_config bk_gsensor bk_httpc bk_https bk_init bk_jpeg_decoder bk_jpeg_encode bk_key_app bk_led_blink bk_libs bk_log bk_modem bk_motor bk_netif bk_network_provisioning bk_network_transfer bk_nfc bk_pan bk_peripheral bk_player_service bk_pm bk_ps bk_rtos bk_smart_config bk_startup bk_system bk_uid bk_usb bk_uvc bk_vfs bk_video_pipeline bk_video_player bk_video_recorder bk_voice_service bk_websocket bk_wifi bk_wifi_driver bt cm33 cmsis common compal compress console coredump cs2p2p driver easy_flash embeded_gcov eq_algorithm fatfs flashdb frame_array_stream g711_decoder g711_encoder g722_decoder g722_encoder hmac_sha_256 http i2s_stream image_convert include iperf json key key_handle littlefs lvgl lwip_intf_v2_1 media_service media_utils mix_algorithm mp3_decoder multimedia network_transfer onboard_dual_dmic_mic_stream onboard_mic_stream onboard_speaker_stream opus_dec opus_enc os os_source ota part_table partitions psa_mbedtls raw_stream release rsp_algorithm sbc_decoder sbc_encoder touch uac_mic_stream uac_speaker_stream uart_debug uart_stream unity utf8 vfs_stream video_engine wanson wanson_armino wav_decoder webclient wifi_transfer zlib[m
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap
+Executing action: set-target
+Build directory '/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap' not found. Nothing to clean.
+Running cmake in directory /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap
+Executing "cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DBEKEN_PLATFORM=1 -DARMINO_SOC=bk7258_ap -DCCACHE_ENABLE=0 /home/nick/armino/bk_solution_ai/projects/beken_genie"...
+Done
+Changing ARMINO_PATH environment variable to: /home/nick/armino/bk_avdk_smp
+/home/nick/armino/bk_avdk_smp/tools/build_tools/armino:366: DeprecationWarning: 'MultiCommand' is deprecated and will be removed in Click 9.0. Use 'Group' instead.
+  class CLI(click.MultiCommand):
+[1/965] Generating linker script...
+[2/965] armino ====> gen file /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/project_elf_src.c...
+[3/965] Generating _build/security.h
+DEBUG:root:parse csv_file=ppc.csv
+DEBUG:root:ppc.csv support prefered csv fields
+DEBUG:root:parse csv_file=gpio_dev.csv
+DEBUG:root:gpio_dev.csv support prefered csv fields
+DEBUG:root:Create _ppc.h
+DEBUG:root:Create tfm_hal_ppc.h
+DEBUG:root:parse csv_file=mpc.csv
+DEBUG:root:mpc.csv support prefered csv fields
+DEBUG:root:Create _mpc.h
+DEBUG:root:parse csv_file=security.csv
+DEBUG:root:security.csv missing Field sig_verify_en
+DEBUG:root:Create security.h
+DEBUG:root:parse csv_file=ota.csv
+DEBUG:root:Field encrypt of ota.csv not supported
+DEBUG:root:parse csv_file=security.csv
+DEBUG:root:security.csv missing Field sig_verify_en
+DEBUG:root:Create _ota.h
+DEBUG:root:Create _otp.h
+DEBUG:root:Create _otp.c
+DEBUG:root:parse csv_file=ota.csv
+DEBUG:root:Field encrypt of ota.csv not supported
+[4/965] Building C object CMakeFiles/app.elf.dir/project_elf_src.c.obj
+[5/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/bk_fdtable.c.obj
+[6/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/str_arch.c.obj
+[7/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_unistd.c.obj
+[8/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_sched.c.obj
+[9/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/platform_stub.c.obj
+[10/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/rtos_ext.c.obj
+[11/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_clock.c.obj
+[12/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_pthread_barrier.c.obj
+[13/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/v10/rtos_debug.c.obj
+[14/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_semaphore.c.obj
+[15/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/pthread_local_storage.c.obj
+[16/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/croutine.c.obj
+[17/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_pthread.c.obj
+[18/965] Building C object armino/utf8/CMakeFiles/__armino_utf8.dir/conv_utf8.c.obj
+[19/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_pthread_cond.c.obj
+[20/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_timer.c.obj
+[21/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_utils.c.obj
+[22/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_pthread_mutex.c.obj
+[23/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/system_cpu0.c.obj
+[24/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/mem_arch.c.obj
+[25/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/portable/GCC/ARM_CM33_NTZ/non_secure/portasm.c.obj
+[26/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/arm.c.obj
+[27/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/event_groups.c.obj
+[28/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/startup_cpu2.c.obj
+[29/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/list.c.obj
+[30/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/smp.c.obj
+[31/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/startup_cpu1.c.obj
+[32/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/system_cpu1.c.obj
+[33/965] Building C object armino/bk_log/CMakeFiles/__armino_bk_log.dir/log.c.obj
+[34/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/system_cpu2.c.obj
+[35/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/dwt.c.obj
+[36/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/jump.c.obj
+[37/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/startup_cpu0.c.obj
+[38/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/os/freertos/cpu.c.obj
+[39/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/stack_base.c.obj
+[40/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/fpb.c.obj
+[41/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/arch_delay.c.obj
+[42/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_log.c.obj
+[43/965] Building C object armino/coredump/CMakeFiles/__armino_coredump.dir/cm_backtrace/cm_backtrace.c.obj
+[44/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_iap.c.obj
+[45/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/easyflash.c.obj
+[46/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_env_legacy.c.obj
+[47/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_utils.c.obj
+[48/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/bk_ef.c.obj
+[49/965] Building C object armino/base64/CMakeFiles/__armino_base64.dir/base_64.c.obj
+[50/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/portable/GCC/ARM_CM33_NTZ/non_secure/port.c.obj
+[51/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_env_legacy_wl.c.obj
+[52/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/timers.c.obj
+[53/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/trap_base_smp.c.obj
+[54/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_mqueue.c.obj
+[55/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/mpu.c.obj
+[56/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/port/ef_port.c.obj
+[57/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/chap-md5.c.obj
+[58/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/queue.c.obj
+[59/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/ffsystem.c.obj
+[60/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/arch_interrupt.c.obj
+[61/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/ccsbcs.c.obj
+[62/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/v10/rtos_pub_smp.c.obj
+[63/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/ffunicode.c.obj
+[64/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/cc936.c.obj
+[65/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/osal/usb_osal_adaptor.c.obj
+[66/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/bk_partition.c.obj
+[67/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/littlefs_adapter.c.obj
+[68/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/portable/MemMang/heap_4.c.obj
+[69/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/bk_file_utils.c.obj
+[70/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/driver_udisk.c.obj
+[71/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/msc/usb_vfs.c.obj
+[72/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/bk_filesystem.c.obj
+[73/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/disk_io.c.obj
+[74/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/stream_buffer.c.obj
+[75/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/driver/usb_driver.c.obj
+[76/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/test_fatfs.c.obj
+[77/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/bk_vfs.c.obj
+[78/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/core/usbd_core.c.obj
+[79/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/fatfs_adapter.c.obj
+[80/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/bk_usb_otg_manual_conversion.c.obj
+[81/965] Building C object armino/avdk_utils/CMakeFiles/__armino_avdk_utils.dir/src/avdk_crc.c.obj
+[82/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/msc/usbh_msc.c.obj
+[83/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/port/beken_musb/usb_dc_beken_musb_mhdrc.c.obj
+[84/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/msc/usbd_msc.c.obj
+[85/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_env.c.obj
+[86/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/video/usbh_video.c.obj
+[87/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/hub/usbh_hub.c.obj
+[88/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/core/usbh_core.c.obj
+[89/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/audio/usbh_audio.c.obj
+[90/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/example/usbh_hub_multiple_classes/bk_usbh_hub_multiple_classes_api.c.obj
+[91/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_dbl.c.obj
+[92/965] Building C object armino/unity/CMakeFiles/__armino_unity.dir/extras/fixture/src/unity_fixture.c.obj
+[93/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_dstr.c.obj
+[94/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_cmd.c.obj
+[95/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/cdc/usbh_cdc_acm.c.obj
+[96/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_rem.c.obj
+[97/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/common/driver.c.obj
+[98/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/reset_reason/reset_reason.c.obj
+[99/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/bk_usbh_simulate_uart/usbh_ch34x.c.obj
+[100/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_lit.c.obj
+[101/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_int.c.obj
+[102/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/example/usb_cdc_acm/bk_usb_cdc_modem.c.obj
+[103/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_str.c.obj
+[104/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/example/usb_cdc_acm/bk_cherry_usb_cdc_acm_api.c.obj
+[105/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_end.c.obj
+[106/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_hashtable.c.obj
+[107/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_date.c.obj
+[108/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_file.c.obj
+[109/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/bk_usbh_simulate_uart/bk_usbh_simulate_uart_api.c.obj
+[110/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_utils.c.obj
+[111/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_driver_common.c.obj
+[112/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/common/dd.c.obj
+[113/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_int_driver.c.obj
+[114/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_bt_driver.c.obj
+[115/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pmu/aon_pmu_driver.c.obj
+[116/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_touch_driver.c.obj
+[117/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/icu/icu_driver.c.obj
+[118/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_video_driver.c.obj
+[119/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_ps_driver.c.obj
+[120/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/port/beken_musb/usb_hc_beken_musb.c.obj
+[121/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/icu/interrupt_base.c.obj
+[122/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/common/drv_model.c.obj
+[123/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_clock_driver.c.obj
+[124/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/uart/uart_statis.c.obj
+[125/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_ctrl.c.obj
+[126/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_psram_driver.c.obj
+[127/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_rex.c.obj
+[128/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/saradc_notify.c.obj
+[129/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/saradc_example.c.obj
+[130/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_wifi_driver.c.obj
+[131/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_driver.c.obj
+[132/965] Building C object armino/unity/CMakeFiles/__armino_unity.dir/src/unity.c.obj
+[133/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/wdt/wdt_driver.c.obj
+[134/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/timer/timer_driver.c.obj
+[135/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/chip_support/chip_support.c.obj
+[136/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/tasks.c.obj
+[137/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_audio_driver.c.obj
+[138/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/gpio/gpio_driver_base.c.obj
+[139/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/pm_ap_core.c.obj
+[140/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/i2c/i2c_unified.c.obj
+[141/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/i2c/i2c_statis.c.obj
+[142/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/argtable3.c.obj
+[143/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_bypass.c.obj
+[144/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/saradc_client.c.obj
+[145/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/i2c/sim_i2c_driver.c.obj
+[146/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/pwr_clk.c.obj
+[147/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/pm_ap_misc.c.obj
+[148/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/h264/h264_driver.c.obj
+[149/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_usb_driver.c.obj
+[150/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/hw_rotate/rott_driver.c.obj
+[151/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/yuv_buf/yuv_buf_driver.c.obj
+[152/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/spi/spi_statis.c.obj
+[153/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_notify.c.obj
+[154/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_svr_test.c.obj
+[155/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_partition.c.obj
+[156/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/uart/printf.c.obj
+[157/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/trng/trng_driver.c.obj
+[158/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/lcd/sim_spi_driver.c.obj
+[159/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/jpeg_enc/jpeg_statis.c.obj
+[160/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/qspi/qspi_statis.c.obj
+[161/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_client.c.obj
+[162/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/jpeg_dec/jpeg_dec_driver.c.obj
+[163/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/dma2d/dma2d_driver.c.obj
+[164/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/lcd/lcd_qspi_driver.c.obj
+[165/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/spi/spi_flash.c.obj
+[166/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/qspi/qspi_psram.c.obj
+[167/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/hw_scale/hw_scale_driver.c.obj
+[168/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/i2c/i2c_driver.c.obj
+[169/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/uart/uart_driver.c.obj
+[170/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sd_card/sdcard_test.c.obj
+[171/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/rtc/aon_rtc_driver_64bit.c.obj
+[172/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/psram/psram_driver.c.obj
+[173/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/lcd/lcd_spi_driver.c.obj
+[174/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/dsp/dsp.c.obj
+[175/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/qspi/qspi_driver.c.obj
+[176/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mbox0_adapter.c.obj
+[177/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/general_dma/dma_driver.c.obj
+[178/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mbox0_cross_core.c.obj
+[179/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/audio/audio_ring_buff.c.obj
+[180/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/audio/aud/aud_common_driver.c.obj
+[181/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/audio/aud/aud_adc_driver.c.obj
+[182/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mbox0_drv.c.obj
+[183/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/jpeg_enc/jpeg_driver.c.obj
+[184/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwm/v1px/pwm_driver.c.obj
+[185/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/lcd/lcd_driver.c.obj
+[186/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/bk_api_rpc_client.c.obj
+[187/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mb_ipc_heartbeat.c.obj
+[188/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mb_chnl_buff.c.obj
+[189/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sdio_host/sdio_host_driver.c.obj
+[190/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/bk_api_ipc_test.c.obj
+[191/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/spinlock/amp_res_lock.c.obj
+[192/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/qspi/qspi_flash.c.obj
+[193/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mailbox_channel.c.obj
+[194/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sd_card/sd_card_driver.c.obj
+[195/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/i2s/i2s_driver.c.obj
+[196/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/spi/spi_driver.c.obj
+[197/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/bk7258_ap/interrupt_statis.c.obj
+[198/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/spinlock/spinlock.c.obj
+[199/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/audio/aud/aud_dac_driver.c.obj
+[200/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mb_ipc_cmd.c.obj
+[201/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/port/hwcsum.c.obj
+[202/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/bk7258_ap/gpio_driver.c.obj
+[203/965] Building C object armino/key/CMakeFiles/__armino_key.dir/multi_button.c.obj
+[204/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/pm_ap_demo.c.obj
+[205/965] Building C object armino/bk_wifi_driver/CMakeFiles/__armino_bk_wifi_driver.dir/wdrv_debug.c.obj
+[206/965] Building C object armino/bk_wifi_driver/CMakeFiles/__armino_bk_wifi_driver.dir/wdrv_ipc.c.obj
+[207/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mb_uart_driver.c.obj
+[208/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/err.c.obj
+[209/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/netifapi.c.obj
+[210/965] Building C object armino/bk_wifi_driver/CMakeFiles/__armino_bk_wifi_driver.dir/wdrv_main.c.obj
+[211/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/bk7258_ap/interrupt.c.obj
+[212/965] Building C object armino/bk_wifi_driver/CMakeFiles/__armino_bk_wifi_driver.dir/wdrv_co_list.c.obj
+[213/965] Building C object armino/bk_wifi_driver/CMakeFiles/__armino_bk_wifi_driver.dir/wdrv_rx.c.obj
+[214/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mb_ipc.c.obj
+[215/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/bk_api_ipc.c.obj
+[216/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/apps/mdns/mdns.c.obj
+[217/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/otp/otp_driver_v1_1.c.obj
+[218/965] Building C object armino/bk_wifi_driver/CMakeFiles/__armino_bk_wifi_driver.dir/wdrv_tx.c.obj
+[219/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/init.c.obj
+[220/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/ff.c.obj
+[221/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/port/wlanif.c.obj
+[222/965] Building C object armino/bk_wifi_driver/CMakeFiles/__armino_bk_wifi_driver.dir/wdrv_cntrl.c.obj
+[223/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/netdb.c.obj
+[224/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sdmadc/sdmadc_driver.c.obj
+[225/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/netbuf.c.obj
+[226/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/inet_chksum.c.obj
+[227/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/port/sys_arch.c.obj
+[228/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/tcpip.c.obj
+[229/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/apps/ifaddrs/lwip_ifaddrs.c.obj
+[230/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/if_api.c.obj
+[231/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/autoip.c.obj
+[232/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ip.c.obj
+[233/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/inet6.c.obj
+[234/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/dhcp6.c.obj
+[235/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/icmp6.c.obj
+[236/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/def.c.obj
+[237/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/api_lib.c.obj
+[238/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/ip4_napt.c.obj
+[239/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/ethip6.c.obj
+[240/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/ip6_addr.c.obj
+[241/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/ip6.c.obj
+[242/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/icmp.c.obj
+[243/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/ip4_addr.c.obj
+[244/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/mld6.c.obj
+[245/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/nd6.c.obj
+[246/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/mem.c.obj
+[247/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/ip6_frag.c.obj
+[248/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/memp.c.obj
+[249/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/apps/ping/ping.c.obj
+[250/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/sys.c.obj
+[251/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/port/net.c.obj
+[252/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/stats.c.obj
+[253/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/ip4.c.obj
+[254/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/debug.c.obj
+[255/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/dns.c.obj
+[256/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ethernet.c.obj
+[257/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/igmp.c.obj
+[258/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/etharp.c.obj
+[259/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/chap-new.c.obj
+[260/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/demand.c.obj
+[261/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/chap_ms.c.obj
+[262/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/timeouts.c.obj
+[263/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/api_msg.c.obj
+[264/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/dhcpd/dhcp-server-main.c.obj
+[265/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/ip4_frag.c.obj
+[266/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/eui64.c.obj
+[267/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/ecp.c.obj
+[268/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/ccp.c.obj
+[269/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/port/modemif.c.obj
+[270/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/eap.c.obj
+[271/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/port/panif.c.obj
+[272/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/netif.c.obj
+[273/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/pppoe.c.obj
+[274/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/pppol2tp.c.obj
+[275/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/raw.c.obj
+[276/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/mppe.c.obj
+[277/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/multilink.c.obj
+[278/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/auth.c.obj
+[279/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/magic.c.obj
+[280/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/pppcrypt.c.obj
+[281/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/polarssl/md4.c.obj
+[282/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/ipv6cp.c.obj
+[283/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/polarssl/des.c.obj
+[284/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/pbuf.c.obj
+[285/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/pppapi.c.obj
+[286/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/polarssl/arc4.c.obj
+[287/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/polarssl/md5.c.obj
+[288/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/tcp_out.c.obj
+[289/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/dhcpd/dhcp-server.c.obj
+[290/965] Building C object armino/bk_adapter/CMakeFiles/__armino_bk_adapter.dir/lib_adapter.c.obj
+[291/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/polarssl/sha1.c.obj
+[292/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto.c.obj
+[293/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/dhcp.c.obj
+[294/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/udp.c.obj
+[295/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_client.c.obj
+[296/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/ppp.c.obj
+[297/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/tcp_in.c.obj
+[298/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/pppos.c.obj
+[299/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/tcp.c.obj
+[300/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/spe/src/misc.c.obj
+[301/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/upap.c.obj
+[302/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/hal_pal/pal_mutex.c.obj
+[303/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/fsm.c.obj
+[304/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_alt/src/aes.c.obj
+[305/965] Building C object armino/bk_netif/CMakeFiles/__armino_bk_netif.dir/bk_netif.c.obj
+[306/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/hal_pal/pal_signal.c.obj
+[307/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_alt/src/otp.c.obj
+[308/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_alt/src/cmac.c.obj
+[309/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/vj.c.obj
+[310/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/sockets.c.obj
+[311/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/hal_pal/pal_string.c.obj
+[312/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_alt/src/sha1.c.obj
+[313/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/common/dubhe_event.c.obj
+[314/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/utils.c.obj
+[315/965] Building C object armino/aec_v3_algorithm/CMakeFiles/__armino_aec_v3_algorithm.dir/aec_v3_algorithm.c.obj
+[316/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_alt/src/sha256.c.obj
+[317/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/hal_pal/pal_log.c.obj
+[318/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/common/dubhe_sram_alloc.c.obj
+[319/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/mac/dubhe_ghash.c.obj
+[320/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/common/dubhe_intr_handler.c.obj
+[321/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/mac/dubhe_cbcmac.c.obj
+[322/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/hal_pal/pal_preempt.c.obj
+[323/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/hal_pal/pal_semaphore.c.obj
+[324/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/common/dubhe_driver.c.obj
+[325/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/hal_pal/pal_heap.c.obj
+[326/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/trng/dubhe_trng.c.obj
+[327/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/hal_pal/pal_time.c.obj
+[328/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/hash/dubhe_hash.c.obj
+[329/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/mac/dubhe_cmac.c.obj
+[330/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/otp/dubhe_otp.c.obj
+[331/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/ipcp.c.obj
+[332/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/dhm.c.obj
+[333/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_alt/src/gcm.c.obj
+[334/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/lcp.c.obj
+[335/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_alt/src/ccm.c.obj
+[336/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/aca/dubhe_aca_hw.c.obj
+[337/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/ecdh.c.obj
+[338/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/aead/dubhe_ccm.c.obj
+[339/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_alt/src/bignum_wrap.c.obj
+[340/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/src/tls_mem.c.obj
+[341/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/bignum_delta.c.obj
+[342/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/aead/dubhe_gcm.c.obj
+[343/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/ecdsa.c.obj
+[344/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/cipher_wrap.c.obj
+[345/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/ecp_curves.c.obj
+[346/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/entropy_poll.c.obj
+[347/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pkcs7.c.obj
+[348/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/md.c.obj
+[349/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/src/tls_hardware.c.obj
+[350/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509write_crt.c.obj
+[351/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/mbedtls/library/platform.c.obj
+[352/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509write.c.obj
+[353/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/sca/dubhe_sca.c.obj
+[354/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509_create.c.obj
+[355/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509_crl.c.obj
+[356/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509_csr.c.obj
+[357/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/mbedtls/library/threading.c.obj
+[358/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/src/tls_connect.c.obj
+[359/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/tests/src/certs.c.obj
+[360/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/mbedtls/programs/test/selftest.c.obj
+[361/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_cache.c.obj
+[362/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509write_csr.c.obj
+[363/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/mps_trace.c.obj
+[364/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/ctr_drbg.c.obj
+[365/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/mps_reader.c.obj
+[366/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/cipher.c.obj
+[367/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls12_server.c.obj
+[368/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls13_keys.c.obj
+[369/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_ticket.c.obj
+[370/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_cookie.c.obj
+[371/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/camellia.c.obj
+[372/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ccm.c.obj
+[373/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls13_server.c.obj
+[374/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls13_client.c.obj
+[375/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/aesni.c.obj
+[376/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/oid.c.obj
+[377/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/mbedtls/library/net_sockets.c.obj
+[378/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/aes.c.obj
+[379/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/aria.c.obj
+[380/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls13_generic.c.obj
+[381/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_debug_helpers_generated.c.obj
+[382/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/asn1write.c.obj
+[383/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ecjpake.c.obj
+[384/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/pkparse.c.obj
+[385/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/debug.c.obj
+[386/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/des.c.obj
+[387/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/chacha20.c.obj
+[388/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ecp_curves_new.c.obj
+[389/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/chachapoly.c.obj
+[390/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_ciphersuites.c.obj
+[391/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/base64.c.obj
+[392/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/hmac_drbg.c.obj
+[393/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/ecp.c.obj
+[394/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/rsa.c.obj
+[395/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/asn1parse.c.obj
+[396/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ripemd160.c.obj
+[397/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/error.c.obj
+[398/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/constant_time.c.obj
+[399/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/gcm.c.obj
+[400/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/sha256.c.obj
+[401/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/sha512.c.obj
+[402/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_client.c.obj
+[403/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/sha3.c.obj
+[404/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/sha1.c.obj
+[405/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pkcs12.c.obj
+[406/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_mac.c.obj
+[407/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/entropy.c.obj
+[408/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/md5.c.obj
+[409/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_aead.c.obj
+[410/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/bignum_core.c.obj
+[411/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/poly1305.c.obj
+[412/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/nist_kw.c.obj
+[413/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_util.c.obj
+[414/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_cipher.c.obj
+[415/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/rsa_alt_helpers.c.obj
+[416/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_slot_management.c.obj
+[417/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_ffdh.c.obj
+[418/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pem.c.obj
+[419/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_rsa.c.obj
+[420/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_ecp.c.obj
+[421/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_hash.c.obj
+[422/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_pake.c.obj
+[423/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_se.c.obj
+[424/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/platform_util.c.obj
+[425/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls12_client.c.obj
+[426/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/hci/hci_distinguish.c.obj
+[427/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509.c.obj
+[428/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_storage.c.obj
+[429/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pk_wrap.c.obj
+[430/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_main.c.obj
+[431/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pkwrite.c.obj
+[432/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_l2cap_export_api.c.obj
+[433/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_hidd_export_api.c.obj
+[434/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bk_pan_api.c.obj
+[435/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_driver_wrappers_no_static.c.obj
+[436/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pkcs5.c.obj
+[437/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bk_a2dp_api.c.obj
+[438/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_spp_export_api.c.obj
+[439/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509_crt.c.obj
+[440/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bk_hfp_api.c.obj
+[441/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pk.c.obj
+[442/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/hci/hal_hci_core.c.obj
+[443/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_hidh_export_api.c.obj
+[444/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/feat_config/bt_feature_config.c.obj
+[445/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/cmac.c.obj
+[446/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/ipc/src/bt_ipc_core.c.obj
+[447/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bk_cli_ble.c.obj
+[448/965] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/phy_notify.c.obj
+[449/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/hci/hci_parse.c.obj
+[450/965] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/net_param.c.obj
+[451/965] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/reboot.c.obj
+[452/965] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/phy_client.c.obj
+[453/965] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_demo.c.obj
+[454/965] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/delay.c.obj
+[455/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_gap_export_api.c.obj
+[456/965] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_api_ipc.c.obj
+[457/965] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/printf_base.c.obj
+[458/965] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/os/freertos/tick.c.obj
+[459/965] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/printf.c.obj
+[460/965] Building C object armino/ota/CMakeFiles/__armino_ota.dir/ota_checksum/CheckSumUtils.c.obj
+[461/965] Building C object armino/bk_init/CMakeFiles/__armino_bk_init.dir/bk_init.c.obj
+[462/965] Building C object armino/ota/CMakeFiles/__armino_ota.dir/ota_nosecurity/ota_http.c.obj
+[463/965] Building C object armino/ota/CMakeFiles/__armino_ota.dir/ota_common.c.obj
+[464/965] Building C object armino/http/CMakeFiles/__armino_http.dir/utils_timer.c.obj
+[465/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/soc/bk7236/bluetooth.c.obj
+[466/965] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/mac.c.obj
+[467/965] Building C object armino/http/CMakeFiles/__armino_http.dir/lite-log.c.obj
+[468/965] Building C object armino/key/CMakeFiles/__armino_key.dir/key_main.c.obj
+[469/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_gsensor.c.obj
+[470/965] Building C object armino/ota/CMakeFiles/__armino_ota.dir/ota.c.obj
+[471/965] Building C object armino/http/CMakeFiles/__armino_http.dir/utils_net.c.obj
+[472/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/jpeg_decode_utils.c.obj
+[473/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_event.c.obj
+[474/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_common.c.obj
+[475/965] Building C object armino/key/CMakeFiles/__armino_key.dir/key_adapter.c.obj
+[476/965] Building C object armino/bk_init/CMakeFiles/__armino_bk_init.dir/components_init.c.obj
+[477/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_os.c.obj
+[478/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/hw/bk_hw_jpeg_decode_ctlr.c.obj
+[479/965] Building C object armino/iperf/CMakeFiles/__armino_iperf.dir/iperf.c.obj
+[480/965] Building C object armino/ota/CMakeFiles/__armino_ota.dir/ota_base_drv.c.obj
+[481/965] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/ble_gap_export_api.c.obj
+[482/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_mico.c.obj
+[483/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_rpc.c.obj
+[484/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_exception.c.obj
+[485/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_fpb.c.obj
+[486/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_timer.c.obj
+[487/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_ota.c.obj
+[488/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_key.c.obj
+[489/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_dwt.c.obj
+[490/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_mem.c.obj
+[491/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/bk_jpeg_decode_hw.c.obj
+[492/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_iperf.c.obj
+[493/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_misc.c.obj
+[494/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_gpio.c.obj
+[495/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_sd.c.obj
+[496/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_uart.c.obj
+[497/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_lib/bignum.c.obj
+[498/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls.c.obj
+[499/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_main.c.obj
+[500/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_pwr.c.obj
+[501/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_msg.c.obj
+[502/965] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_api.c.obj
+[503/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_trng.c.obj
+[504/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/rpc_client_gpio.c.obj
+[505/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_spi.c.obj
+[506/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_reg.c.obj
+[507/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_lwip.c.obj
+[508/965] Building C object armino/http/CMakeFiles/__armino_http.dir/utils_httpc.c.obj
+[509/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_flash.c.obj
+[510/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_wifi.c.obj
+[511/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_flash_perf.c.obj
+[512/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_easyflash.c.obj
+[513/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_i2c.c.obj
+[514/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/psram_ll.c.obj
+[515/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_fatfs.c.obj
+[516/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/calendar_hal_debug.c.obj
+[517/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_interrupt.c.obj
+[518/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/calendar_ll.c.obj
+[519/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/pwm_ll.c.obj
+[520/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_dma.c.obj
+[521/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/timer_ll.c.obj
+[522/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/timer_hal_debug.c.obj
+[523/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/mpu_cfg.c.obj
+[524/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_sdio_host.c.obj
+[525/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_modem.c.obj
+[526/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/timer_hal.c.obj
+[527/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/gpio_ll.c.obj
+[528/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/dma_hal_debug.c.obj
+[529/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/dma_ll.c.obj
+[530/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/uart_ll.c.obj
+[531/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_vfs.c.obj
+[532/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/pwm_hal_debug.c.obj
+[533/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/gpio_hal_debug.c.obj
+[534/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/wdt_ll.c.obj
+[535/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/efuse_ll.c.obj
+[536/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/trng_ll.c.obj
+[537/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/icu_ll.c.obj
+[538/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/shell_mailbox_cp1.c.obj
+[539/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/efuse_hal_debug.c.obj
+[540/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/spi_ll.c.obj
+[541/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/icu_hal_debug.c.obj
+[542/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/trng_hal_debug.c.obj
+[543/965] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/home/nick/armino/bk_avdk_smp/ap/components/bk_trustengine/dubhe_driver/src/crypto/aca/dubhe_aca.c.obj
+[544/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/spi_hal_debug.c.obj
+[545/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_aon_rtc.c.obj
+[546/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/i2c_ll.c.obj
+[547/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/shell_uart.c.obj
+[548/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/wdt_hal_debug.c.obj
+[549/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_qspi.c.obj
+[550/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/flash_ll.c.obj
+[551/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_pwm.c.obj
+[552/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_usb.c.obj
+[553/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/flash_hal_debug.c.obj
+[554/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/jpeg_ll.c.obj
+[555/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/jpeg_hal_debug.c.obj
+[556/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/uart_hal_debug.c.obj
+[557/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/adc_hal_debug.c.obj
+[558/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/i2c_hal_debug.c.obj
+[559/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/dma2d_hal_debug.c.obj
+[560/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_flash_test.c.obj
+[561/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/sdio_hal_debug.c.obj
+[562/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/yuv_buf_hal_debug.c.obj
+[563/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/ckmn_ll.c.obj
+[564/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/adc_ll.c.obj
+[565/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/sdmadc_hal_debug.c.obj
+[566/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/lin_ll.c.obj
+[567/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/lin_hal_debug.c.obj
+[568/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/ckmn_hal_debug.c.obj
+[569/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_netif.c.obj
+[570/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/sys_pm_hal_debug.c.obj
+[571/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/sys_pm_hal_ctrl.c.obj
+[572/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/aon_pmu_hal_debug.c.obj
+[573/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/qspi_hal_debug.c.obj
+[574/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/icu_hal.c.obj
+[575/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/sys_clock_hal_debug.c.obj
+[576/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/aon_pmu_hal.c.obj
+[577/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/trng_hal.c.obj
+[578/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/flash_hal.c.obj
+[579/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/dma_hal.c.obj
+[580/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/i2c_hal.c.obj
+[581/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/jpeg_hal.c.obj
+[582/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/i2s_hal.c.obj
+[583/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/sys_hal_debug.c.obj
+[584/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/wdt_hal.c.obj
+[585/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/otp_hal.c.obj
+[586/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/sdio_hal.c.obj
+[587/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/sdio_host_hal.c.obj
+[588/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/timer_hal.c.obj
+[589/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/yuv_buf_hal.c.obj
+[590/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/mbox0_hal.c.obj
+[591/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/uart_hal.c.obj
+[592/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/spi_hal.c.obj
+[593/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/h264_hal.c.obj
+[594/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/sys_pm_hal.c.obj
+[595/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/sdmadc_hal.c.obj
+[596/965] Building C object armino/bk_startup/CMakeFiles/__armino_bk_startup.dir/freertos/rtos_init.c.obj
+[597/965] Building C object armino/bk_common/CMakeFiles/__armino_bk_common.dir/bk_feature.c.obj
+[598/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/adc_hal.c.obj
+[599/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/scale0_hal.c.obj
+[600/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/scale1_hal.c.obj
+[601/965] Linking C static library armino/bk_common/libbk_common.a
+[602/965] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/shell_task.c.obj
+[603/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/psram_hal.c.obj
+[604/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/aud_hal.c.obj
+[605/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/lcd_disp_hal.c.obj
+[606/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/gpio_hal.c.obj
+[607/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/qspi_hal.c.obj
+[608/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/dma2d_hal.c.obj
+[609/965] Building C object armino/audio_utils/CMakeFiles/__armino_audio_utils.dir/uart_util.c.obj
+[610/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/audio_thread.c.obj
+[611/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/audio_mem.c.obj
+[612/965] Building C object armino/bk_startup/CMakeFiles/__armino_bk_startup.dir/system_main.c.obj
+[613/965] Building C object armino/bk_asr_service/CMakeFiles/__armino_bk_asr_service.dir/wanson/bk_wanson_asr_intf.c.obj
+[614/965] Building C object armino/bk_aud_param_ctrl/CMakeFiles/__armino_bk_aud_param_ctrl.dir/audio_dbgtool_intf.c.obj
+[615/965] Building C object armino/audio_utils/CMakeFiles/__armino_audio_utils.dir/debug_dump_util.c.obj
+[616/965] Building C object armino/bk_aud_param_ctrl/CMakeFiles/__armino_bk_aud_param_ctrl.dir/audio_param_ctrl.c.obj
+[617/965] Building C object armino/bk_event/CMakeFiles/__armino_bk_event.dir/event.c.obj
+[618/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/cb_port.c.obj
+[619/965] Linking C static library armino/bk_event/libbk_event.a
+[620/965] Linking C static library armino/bk_startup/libbk_startup.a
+[621/965] Building C object armino/audio_utils/CMakeFiles/__armino_audio_utils.dir/count_util.c.obj
+[622/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/audio_port_info_list.c.obj
+[623/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/framebuf.c.obj
+[624/965] Building C object armino/audio_utils/CMakeFiles/__armino_audio_utils.dir/vfs_util.c.obj
+[625/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/audio_port.c.obj
+[626/965] Building C object armino/audio_utils/CMakeFiles/__armino_audio_utils.dir/debug_dump_cli.c.obj
+[627/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/audio_event_iface.c.obj
+[628/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/audio_pipeline.c.obj
+[629/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/jpeg_dec_hal.c.obj
+[630/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/fb_port.c.obj
+[631/965] Building C object armino/bk_asr_service/CMakeFiles/__armino_bk_asr_service.dir/src/bk_asr_service.c.obj
+[632/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/rb_port.c.obj
+[633/965] Building C object armino/opus_dec/CMakeFiles/__armino_opus_dec.dir/opus_dec.c.obj
+[634/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/ringbuf.c.obj
+[635/965] Building C object armino/g711_decoder/CMakeFiles/__armino_g711_decoder.dir/g711_decoder.c.obj
+[636/965] Building C object armino/array_stream/CMakeFiles/__armino_array_stream.dir/array_stream.c.obj
+[637/965] Building C object armino/opus_enc/CMakeFiles/__armino_opus_enc.dir/opus_enc.c.obj
+[638/965] Building C object armino/bk7258_ap/CMakeFiles/__armino_bk7258_ap.dir/hal/sys_hal.c.obj
+[639/965] Building C object armino/g722_decoder/CMakeFiles/__armino_g722_decoder.dir/g722_decoder.c.obj
+[640/965] Building C object armino/uart_stream/CMakeFiles/__armino_uart_stream.dir/uart_stream.c.obj
+[641/965] Building C object armino/g711_encoder/CMakeFiles/__armino_g711_encoder.dir/g711_encoder.c.obj
+[642/965] Building C object armino/bt/CMakeFiles/__armino_bt.dir/ble_boarding/dm_ble_boarding.c.obj
+[643/965] Building C object armino/mp3_decoder/CMakeFiles/__armino_mp3_decoder.dir/mp3_decoder.c.obj
+[644/965] Building C object armino/raw_stream/CMakeFiles/__armino_raw_stream.dir/raw_stream.c.obj
+[645/965] Building C object armino/bk_pan/CMakeFiles/__armino_bk_pan.dir/pan_demo_cli.c.obj
+[646/965] Building C object armino/bk_asr_service/CMakeFiles/__armino_bk_asr_service.dir/src/bk_asr.c.obj
+[647/965] Building C object armino/bk_pan/CMakeFiles/__armino_bk_pan.dir/bt_comm_list.c.obj
+[648/965] Building C object armino/bk_pan/CMakeFiles/__armino_bk_pan.dir/hidd_service.c.obj
+[649/965] Building C object armino/onboard_mic_stream/CMakeFiles/__armino_onboard_mic_stream.dir/onboard_mic_stream.c.obj
+[650/965] Building C object armino/media_utils/CMakeFiles/__armino_media_utils.dir/src/bk_list_edge.c.obj
+[651/965] Building C object armino/bk_pan/CMakeFiles/__armino_bk_pan.dir/pan_service.c.obj
+[652/965] Building C object armino/media_utils/CMakeFiles/__armino_media_utils.dir/src/media_utils.c.obj
+[653/965] Building C object armino/bk_camera/CMakeFiles/__armino_bk_camera.dir/src/bk_camera.c.obj
+[654/965] Building C object armino/bk_pan/CMakeFiles/__armino_bk_pan.dir/bt_manager.c.obj
+[655/965] Building C object armino/multimedia/CMakeFiles/__armino_multimedia.dir/comm/frame_buffer.c.obj
+[656/965] Building C object armino/bk_camera/CMakeFiles/__armino_bk_camera.dir/src/dvp/bk_camera_dvp_ctlr.c.obj
+[657/965] Building C object armino/uac_mic_stream/CMakeFiles/__armino_uac_mic_stream.dir/uac_mic_stream.c.obj
+[658/965] Building C object armino/bk_camera/CMakeFiles/__armino_bk_camera.dir/src/uvc/bk_camera_uvc_ctlr.c.obj
+[659/965] Building C object armino/multimedia/CMakeFiles/__armino_multimedia.dir/core/media_mem_share.c.obj
+[660/965] Building C object armino/audio_pipeline/CMakeFiles/__armino_audio_pipeline.dir/audio_element.c.obj
+[661/965] Building C object armino/bt/CMakeFiles/__armino_bt.dir/ble_boarding/ble_boarding.c.obj
+[662/965] Building C object armino/bk_pan/CMakeFiles/__armino_bk_pan.dir/storage/bluetooth_storage.c.obj
+[663/965] Building C object armino/media_utils/CMakeFiles/__armino_media_utils.dir/src/psram_mem_slab.c.obj
+[664/965] Building C object armino/multimedia/CMakeFiles/__armino_multimedia.dir/pipeline/uvc_pipeline_act.c.obj
+[665/965] Building C object armino/uac_speaker_stream/CMakeFiles/__armino_uac_speaker_stream.dir/uac_speaker_stream.c.obj
+[666/965] Building C object armino/bk_dma2d/CMakeFiles/__armino_bk_dma2d.dir/src/bk_dma2d.c.obj
+[667/965] Building C object armino/multimedia/CMakeFiles/__armino_multimedia.dir/pipeline/jpeg_decode_list.c.obj
+[668/965] Building C object armino/bk_display/CMakeFiles/__armino_bk_display.dir/src/dual_spi/bk_display_dual_spi_ctlr.c.obj
+[669/965] Building C object armino/bk_display/CMakeFiles/__armino_bk_display.dir/src/dual_qspi/bk_display_dual_qspi_ctlr.c.obj
+[670/965] Building C object armino/bk_gsensor/CMakeFiles/__armino_bk_gsensor.dir/bk_gsensor.c.obj
+[671/965] Building C object armino/bk_display/CMakeFiles/__armino_bk_display.dir/src/spi/bk_display_spi_ctlr.c.obj
+[672/965] Building C object armino/bk_display/CMakeFiles/__armino_bk_display.dir/src/rgb/bk_display_rgb_ctlr.c.obj
+[673/965] Building C object armino/multimedia/CMakeFiles/__armino_multimedia.dir/pipeline/jpeg_get_pipeline.c.obj
+[674/965] Building C object armino/bk_display/CMakeFiles/__armino_bk_display.dir/src/mcu/bk_display_mcu_ctlr.c.obj
+[675/965] Building C object armino/bk_dvp/CMakeFiles/__armino_bk_dvp.dir/src/dvp_common.c.obj
+[676/965] Building C object armino/onboard_speaker_stream/CMakeFiles/__armino_onboard_speaker_stream.dir/onboard_speaker_stream.c.obj
+[677/965] Building C object armino/bk_display/CMakeFiles/__armino_bk_display.dir/src/bk_display.c.obj
+[678/965] Building C object armino/bk_display/CMakeFiles/__armino_bk_display.dir/src/qspi/bk_display_qspi_ctlr.c.obj
+[679/965] Building C object armino/bk_dma2d/CMakeFiles/__armino_bk_dma2d.dir/src/bk_dma2d_ctlr.c.obj
+[680/965] Building C object armino/bk_modem/CMakeFiles/__armino_bk_modem.dir/src/bk_modem_dce.c.obj
+[681/965] Building C object armino/bk_gsensor/CMakeFiles/__armino_bk_gsensor.dir/gsensor_demo.c.obj
+[682/965] Building C object armino/bk_modem/CMakeFiles/__armino_bk_modem.dir/src/bk_modem_at_cmd.c.obj
+[683/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/bk_jpeg_decode_sw.c.obj
+[684/965] Building C object armino/bk_gsensor/CMakeFiles/__armino_bk_gsensor.dir/arithmetic_module.c.obj
+[685/965] Building C object armino/bk_gsensor/CMakeFiles/__armino_bk_gsensor.dir/gsensor_sc7a20.c.obj
+[686/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/sw/bk_sw_jpeg_decode_ctlr.c.obj
+[687/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/hw/bk_hw_jpeg_decode_opt_ctlr.c.obj
+[688/965] Building C object armino/multimedia/CMakeFiles/__armino_multimedia.dir/pipeline/lcd_scale_pipeline.c.obj
+[689/965] Building C object armino/bk_modem/CMakeFiles/__armino_bk_modem.dir/src/bk_modem_usbh_if.c.obj
+[690/965] Building C object armino/webclient/CMakeFiles/__armino_webclient.dir/webclient.c.obj
+[691/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/sw/sw_jpeg_decode_cp2.c.obj
+[692/965] Building C object armino/bk_modem/CMakeFiles/__armino_bk_modem.dir/src/bk_modem_netif.c.obj
+[693/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/sw/sw_jpeg_decode_cp1.c.obj
+[694/965] Building C object armino/multimedia/CMakeFiles/__armino_multimedia.dir/pipeline/h264_encode_pipeline.c.obj
+[695/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/bk_peripheral.c.obj
+[696/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/lcd_panel_devices.c.obj
+[697/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/sw/sw_jpeg_decode_dual_core.c.obj
+[698/965] Building C object armino/bk_modem/CMakeFiles/__armino_bk_modem.dir/src/bk_modem_main.c.obj
+[699/965] Building C object armino/bk_network_provisioning/CMakeFiles/__armino_bk_network_provisioning.dir/src/ble_scheme/ble_provisioning.c.obj
+[700/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/hw/hw_jpeg_decode_opt.c.obj
+[701/965] Building C object armino/bk_modem/CMakeFiles/__armino_bk_modem.dir/src/bk_modem_dte.c.obj
+[702/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/rgb/lcd_h050iwv.c.obj
+[703/965] Building C object armino/multimedia/CMakeFiles/__armino_multimedia.dir/pipeline/jpeg_decode_pipeline.c.obj
+[704/965] Building C object armino/multimedia/CMakeFiles/__armino_multimedia.dir/pipeline/yuv_rotate_pipeline.c.obj
+[705/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/rgb/lcd_hx8282.c.obj
+[706/965] Building C object armino/bk_modem/CMakeFiles/__armino_bk_modem.dir/src/bk_modem_uart.c.obj
+[707/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/hw/hw_jpeg_decode.c.obj
+[708/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/rgb/lcd_md0430r.c.obj
+[709/965] Building C object armino/bk_network_provisioning/CMakeFiles/__armino_bk_network_provisioning.dir/src/bk_network_provisioning.c.obj
+[710/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/rgb/lcd_md0700r.c.obj
+[711/965] Building C object armino/bk_dvp/CMakeFiles/__armino_bk_dvp.dir/src/bk_dvp.c.obj
+[712/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/rgb/lcd_st7282.c.obj
+[713/965] Building C object armino/bk_jpeg_decoder/CMakeFiles/__armino_bk_jpeg_decoder.dir/src/sw/bk_sw_jpeg_decode_on_multi_core_ctlr.c.obj
+[714/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/spi/lcd_spi_gc9d01.c.obj
+[715/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/dvp/dvp_gc2145.c.obj
+[716/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/dvp/dvp_hm1055.c.obj
+[717/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/rgb/lcd_aml01.c.obj
+[718/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/dvp/dvp_sensor_devices.c.obj
+[719/965] Building C object armino/bk_uid/CMakeFiles/__armino_bk_uid.dir/bk_uid_adaptor.c.obj
+[720/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/dvp/dvp_gc0308.c.obj
+[721/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/rgb/lcd_st7701s_ly.c.obj
+[722/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/rgb/lcd_st7701s.c.obj
+[723/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/dvp/dvp_sc101.c.obj
+[724/965] Building C object armino/bk_uid/CMakeFiles/__armino_bk_uid.dir/bk_uid.c.obj
+[725/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/rgb/lcd_st7701sn.c.obj
+[726/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/mcu/lcd_st7796s.c.obj
+[727/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/dvp/dvp_gc0328c.c.obj
+[728/965] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/pwm_hal_v1px.c.obj
+[729/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/dvp/dvp_ov2640.c.obj
+[730/965] Building C object armino/bk_pm/CMakeFiles/__armino_bk_pm.dir/pm_model.c.obj
+[731/965] Building C object armino/bk_pm/CMakeFiles/__armino_bk_pm.dir/low_vol.c.obj
+[732/965] Building C object armino/bk_pm/CMakeFiles/__armino_bk_pm.dir/pm_misc.c.obj
+[733/965] Linking C static library armino/common/libcommon.a
+[734/965] Building C object armino/bk_network_provisioning/CMakeFiles/__armino_bk_network_provisioning.dir/src/ble_scheme/ble_provisioning_utils.c.obj
+[735/965] Building C object armino/bk_video_pipeline/CMakeFiles/__armino_bk_video_pipeline.dir/bk_video_pipeline.c.obj
+[736/965] Building C object armino/bk_video_pipeline/CMakeFiles/__armino_bk_video_pipeline.dir/src/bk_video_pipeline_ctlr.c.obj
+[737/965] Linking C static library armino/bk7258_ap/libbk7258_ap.a
+[738/965] Linking C static library armino/bk_cli/libbk_cli.a
+[739/965] Building C object armino/bk_peripheral/CMakeFiles/__armino_bk_peripheral.dir/src/lcd/mcu/lcd_nt35510_mcu.c.obj
+[740/965] Building C object armino/bk_uvc/CMakeFiles/__armino_bk_uvc.dir/src/uvc_urb_list.c.obj
+[741/965] Linking C static library armino/key/libkey.a
+[742/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/legacy/src/avi_player.c.obj
+[743/965] Linking C static library armino/http/libhttp.a
+[744/965] Linking C static library armino/ota/libota.a
+[745/965] Linking C static library armino/bk_init/libbk_init.a
+[746/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/legacy/src/avi_player_jpeg_decode.c.obj
+[747/965] Linking C static library armino/iperf/libiperf.a
+[748/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/common/bk_video_player_buffer_pool.c.obj
+[749/965] Linking C static library armino/bk_system/libbk_system.a
+[750/965] Building C object armino/image_convert/CMakeFiles/__armino_image_convert.dir/image_convert.c.obj
+[751/965] Linking C static library armino/bk_wifi/libbk_wifi.a
+[752/965] Building C object armino/compress/CMakeFiles/__armino_compress.dir/decompress.c.obj
+[753/965] Linking C static library armino/bk_bluetooth/libbk_bluetooth.a
+[754/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/common/bk_video_player_file_list.c.obj
+[755/965] Building C object armino/bk_uvc/CMakeFiles/__armino_bk_uvc.dir/src/uvc_stream_list.c.obj
+[756/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/modules/video_decoder/bk_video_player_virtual_h264_decoder.c.obj
+[757/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/src/bk_video_player_engine.c.obj
+[758/965] Linking C static library armino/psa_mbedtls/libpsa_mbedtls.a
+[759/965] Linking C static library armino/bk_netif/libbk_netif.a
+[760/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/src/bk_video_player_container_parse.c.obj
+[761/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/common/bk_video_player_pipeline.c.obj
+[762/965] Linking C static library armino/lwip_intf_v2_1/liblwip_intf_v2_1.a
+[763/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/src/bk_video_player_video_decode.c.obj
+[764/965] Building C object armino/os/CMakeFiles/__armino_os.dir/smp/core_affinity/affinity.c.obj
+[765/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/src/bk_video_player_playlist.c.obj
+[766/965] Building C object armino/bk_pm/CMakeFiles/__armino_bk_pm.dir/pm.c.obj
+[767/965] Building C object armino/bk_player_service/CMakeFiles/__armino_bk_player_service.dir/src/bk_player_service.c.obj
+[768/965] Linking C static library armino/bk_wifi_driver/libbk_wifi_driver.a
+[769/965] Building C object armino/bk_voice_service/CMakeFiles/__armino_bk_voice_service.dir/src/bk_voice_read_service.c.obj
+[770/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/compress.c.obj
+[771/965] Building C object armino/bk_voice_service/CMakeFiles/__armino_bk_voice_service.dir/src/bk_voice_write_service.c.obj
+[772/965] Building C object armino/media_service/CMakeFiles/__armino_media_service.dir/src/media_service.c.obj
+[773/965] Building C object armino/media_service/CMakeFiles/__armino_media_service.dir/osi_wrapper/video_osi_wrapper.c.obj
+[774/965] Building C object armino/media_service/CMakeFiles/__armino_media_service.dir/osi_wrapper/audio_osi_wrapper.c.obj
+[775/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/adler32.c.obj
+[776/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/gzclose.c.obj
+[777/965] Linking C static library armino/driver/libdriver.a
+[778/965] Building C object armino/hmac_sha_256/CMakeFiles/__armino_hmac_sha_256.dir/pbkdf2_sha256.c.obj
+[779/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/gzclose.c.obj
+[780/965] Linking C static library armino/console/libconsole.a
+[781/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/crc32.c.obj
+[782/965] Building C object armino/bk_voice_service/CMakeFiles/__armino_bk_voice_service.dir/cli/voice_cli.c.obj
+[783/965] Building C object armino/wifi_transfer/CMakeFiles/__armino_wifi_transfer.dir/src/wifi_transfer.c.obj
+[784/965] Linking C static library armino/avdk_utils/libavdk_utils.a
+[785/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/uncompr.c.obj
+[786/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/src/bk_video_player_audio_decode.c.obj
+[787/965] Linking C static library armino/unity/libunity.a
+[788/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/inftrees.c.obj
+[789/965] Linking C static library armino/bk_usb/libbk_usb.a
+[790/965] Building C object armino/json/CMakeFiles/__armino_json.dir/cJSON.c.obj
+[791/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/compress.c.obj
+[792/965] Linking C static library armino/bk_vfs/libbk_vfs.a
+[793/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/zutil.c.obj
+[794/965] Linking C static library armino/fatfs/libfatfs.a
+[795/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/adler32.c.obj
+[796/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/inffast.c.obj
+[797/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/gzlib.c.obj
+[798/965] Linking C static library armino/easy_flash/libeasy_flash.a
+[799/965] Linking C static library armino/base64/libbase64.a
+[800/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/inftrees.c.obj
+[801/965] Linking C static library armino/bk_log/libbk_log.a
+[802/965] Linking C static library armino/cm33/libcm33.a
+[803/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/zutil.c.obj
+[804/965] Linking C static library armino/cmsis/libcmsis.a
+[805/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/crc32.c.obj
+[806/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/gzlib.c.obj
+[807/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/infback.c.obj
+[808/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/gzwrite.c.obj
+[809/965] Building C object armino/bk_video_player/CMakeFiles/__armino_bk_video_player.dir/src/bk_video_player_ctlr.c.obj
+[810/965] Linking C static library armino/coredump/libcoredump.a
+[811/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/gzread.c.obj
+[812/965] Linking C static library armino/os_source/libos_source.a
+[813/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/gzwrite.c.obj
+[814/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/uncompr.c.obj
+[815/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/gzread.c.obj
+[816/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/file.c.obj
+[817/965] Linking C static library armino/bk_rtos/libbk_rtos.a
+[818/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/agora_thread.c.obj
+[819/965] Linking C static library armino/utf8/libutf8.a
+[820/965] Building C object armino/bk_uvc/CMakeFiles/__armino_bk_uvc.dir/src/bk_uvc.c.obj
+[821/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/infback.c.obj
+[822/965] Linking C static library armino/bk_adapter/libbk_adapter.a
+[823/965] Linking C static library armino/bk_aud_param_ctrl/libbk_aud_param_ctrl.a
+[824/965] Linking C static library armino/bk_asr_service/libbk_asr_service.a
+[825/965] Linking C static library armino/audio_pipeline/libaudio_pipeline.a
+[826/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/panic.c.obj
+[827/965] Building C object armino/bk_voice_service/CMakeFiles/__armino_bk_voice_service.dir/src/bk_voice_service.c.obj
+[828/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/inffast.c.obj
+[829/965] Linking C static library armino/aec_v3_algorithm/libaec_v3_algorithm.a
+[830/965] Linking C static library armino/audio_utils/libaudio_utils.a
+[831/965] Linking C static library armino/g722_decoder/libg722_decoder.a
+[832/965] Linking C static library armino/g711_decoder/libg711_decoder.a
+[833/965] Linking C static library armino/opus_dec/libopus_dec.a
+[834/965] Linking C static library armino/array_stream/libarray_stream.a
+[835/965] Linking C static library armino/onboard_speaker_stream/libonboard_speaker_stream.a
+[836/965] Linking C static library armino/g711_encoder/libg711_encoder.a
+[837/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/log.c.obj
+[838/965] Linking C static library armino/opus_enc/libopus_enc.a
+[839/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/fileobj.c.obj
+[840/965] Linking C static library armino/onboard_mic_stream/libonboard_mic_stream.a
+[841/965] Linking C static library armino/raw_stream/libraw_stream.a
+[842/965] Linking C static library armino/mp3_decoder/libmp3_decoder.a
+[843/965] Linking C static library armino/uac_mic_stream/libuac_mic_stream.a
+[844/965] Linking C static library armino/uac_speaker_stream/libuac_speaker_stream.a
+[845/965] Linking C static library armino/uart_stream/libuart_stream.a
+[846/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/osmp.c.obj
+[847/965] Linking C static library armino/webclient/libwebclient.a
+[848/965] Linking C static library armino/bt/libbt.a
+[849/965] Linking C static library armino/bk_pan/libbk_pan.a
+[850/965] Linking C static library armino/bk_camera/libbk_camera.a
+[851/965] Linking C static library armino/media_utils/libmedia_utils.a
+[852/965] Linking C static library armino/bk_modem/libbk_modem.a
+[853/965] Linking C static library armino/bk_peripheral/libbk_peripheral.a
+[854/965] Linking C static library armino/bk_uid/libbk_uid.a
+[855/965] Linking C static library armino/json/libjson.a
+[856/965] Linking C static library armino/bk_pm/libbk_pm.a
+[857/965] Linking C static library armino/bk_display/libbk_display.a
+[858/965] Linking C static library armino/bk_gsensor/libbk_gsensor.a
+[859/965] Linking C static library armino/bk_player_service/libbk_player_service.a
+[860/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/trees.c.obj
+[861/965] Linking C static library armino/bk_dvp/libbk_dvp.a
+[862/965] Linking C static library armino/bk_voice_service/libbk_voice_service.a
+[863/965] Linking C static library armino/image_convert/libimage_convert.a
+[864/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/select_mp.c.obj
+[865/965] Linking C static library armino/compress/libcompress.a
+[866/965] Linking C static library armino/bk_uvc/libbk_uvc.a
+[867/965] Linking C static library armino/bk_network_provisioning/libbk_network_provisioning.a
+[868/965] Linking C static library armino/os/libos.a
+[869/965] Linking C static library armino/multimedia/libmultimedia.a
+[870/965] Linking C static library armino/hmac_sha_256/libhmac_sha_256.a
+[871/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/thread.c.obj
+[872/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/poll_mp.c.obj
+[873/965] Linking C static library armino/bk_jpeg_decoder/libbk_jpeg_decoder.a
+[874/965] Linking C static library armino/bk_dma2d/libbk_dma2d.a
+[875/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/et_mp.c.obj
+[876/965] Linking C static library armino/bk_video_pipeline/libbk_video_pipeline.a
+[877/965] Linking C static library armino/media_service/libmedia_service.a
+[878/965] Linking C static library armino/wifi_transfer/libwifi_transfer.a
+[879/965] Linking C static library armino/bk_video_player/libbk_video_player.a
+[880/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/time.c.obj
+[881/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/version.c.obj
+[882/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/marshalling-base-obj.c.obj
+[883/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/rt_monitor.c.obj
+[884/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/errno.c.obj
+[885/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/byteswap.c.obj
+[886/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/cond.c.obj
+[887/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/deflate.c.obj
+[888/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/atomic.c.obj
+[889/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/bitmap.c.obj
+[890/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/rwlock.c.obj
+[891/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/utils.c.obj
+[892/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlib.dir/inflate.c.obj
+[893/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/net/inet_ntop.c.obj
+[894/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/rwlock-xadd.c.obj
+[895/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/psbuff.c.obj
+[896/965] Linking C static library armino/zlib/zlib_v1_3_1/libzlib.a
+[897/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/mm/mm.c.obj
+[898/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/iofd.c.obj
+[899/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/mpqp.c.obj
+[900/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/platform/src/bk7258/aosl_hal_file.c.obj
+[901/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/platform/src/bk7258/aosl_hal_log.c.obj
+[902/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/trees.c.obj
+[903/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/thread.c.obj
+[904/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/platform/src/bk7258/aosl_hal_atomic.c.obj
+[905/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/tls.c.obj
+[906/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/refobj.c.obj
+[907/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/net/if.c.obj
+[908/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/net/inet_pton.c.obj
+[909/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/net/dns.c.obj
+[910/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/platform/src/bk7258/aosl_hal_memory.c.obj
+[911/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/inflate.c.obj
+[912/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/platform/src/bk7258/aosl_hal_errno.c.obj
+[913/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/net/route.c.obj
+[914/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/rbtree.c.obj
+[915/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/platform/src/bk7258/aosl_hal_iomp.c.obj
+[916/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/net/ipv6.c.obj
+[917/965] Building C object armino/zlib/zlib_v1_3_1/CMakeFiles/zlibstatic.dir/deflate.c.obj
+[918/965] Building C object armino/bk_led_blink/CMakeFiles/__armino_bk_led_blink.dir/led_app.c.obj
+[919/965] Building C object armino/bk_countdown/CMakeFiles/__armino_bk_countdown.dir/countdown.c.obj
+[920/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/platform/src/bk7258/aosl_hal_time.c.obj
+[921/965] Linking C static library armino/zlib/zlib_v1_3_1/libzlibstatic.a
+[922/965] Building C object armino/bk_countdown/CMakeFiles/__armino_bk_countdown.dir/countdown_app.c.obj
+[923/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/platform/src/bk7258/aosl_hal_utils.c.obj
+[924/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/platform/src/bk7258/aosl_hal_thread.c.obj
+[925/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/platform/src/bk7258/aosl_hal_socket.c.obj
+[926/965] Building C object armino/bk_led_blink/CMakeFiles/__armino_bk_led_blink.dir/led_blink.c.obj
+[927/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/mpq.c.obj
+[928/965] Linking C static library armino/bk_led_blink/libbk_led_blink.a
+[929/965] Building C object armino/video_engine/CMakeFiles/__armino_video_engine.dir/video_frame_que.c.obj
+[930/965] Building C object armino/bk_factory_config/CMakeFiles/__armino_bk_factory_config.dir/bk_factory_config.c.obj
+[931/965] Building C object armino/bk_dual_screen_avi_player/CMakeFiles/__armino_bk_dual_screen_avi_player.dir/bk_dual_screen_avi_player.c.obj
+[932/965] Linking C static library armino/bk_factory_config/libbk_factory_config.a
+[933/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/timer.c.obj
+[934/965] Linking C static library armino/bk_countdown/libbk_countdown.a
+[935/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/lib/marshalling.c.obj
+[936/965] Building C object armino/audio_engine/CMakeFiles/__armino_audio_engine.dir/audio_engine_cli.c.obj
+[937/965] Building C object armino/bk_motor/CMakeFiles/__armino_bk_motor.dir/motor.c.obj
+[938/965] Building C object armino/network_transfer/CMakeFiles/__armino_network_transfer.dir/agora_rtc/agent_utils/AgoraWebClientUtils.c.obj
+[939/965] Linking C static library armino/bk_motor/libbk_motor.a
+[940/965] Building C object armino/video_engine/CMakeFiles/__armino_video_engine.dir/video_engine.c.obj
+[941/965] Building C object armino/bk_dual_screen_avi_player/CMakeFiles/__armino_bk_dual_screen_avi_player.dir/bk_ota_display.c.obj
+[942/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/kernel/task.c.obj
+[943/965] Building C object armino/agora-iot-sdk/CMakeFiles/__armino_agora-iot-sdk.dir/hal/aosl/net/sk_utils.c.obj
+[944/965] Linking C static library armino/bk_dual_screen_avi_player/libbk_dual_screen_avi_player.a
+[945/965] Building C object armino/network_transfer/CMakeFiles/__armino_network_transfer.dir/network_transfer.c.obj
+[946/965] Building C object armino/bk_key_app/CMakeFiles/__armino_bk_key_app.dir/key_app_service.c.obj
+[947/965] Linking C static library armino/agora-iot-sdk/libagora-iot-sdk.a
+[948/965] Building C object armino/audio_engine/CMakeFiles/__armino_audio_engine.dir/audio_engine_prompt_tone.c.obj
+[949/965] Building C object armino/network_transfer/CMakeFiles/__armino_network_transfer.dir/agora_rtc/agora_rtc_engine.c.obj
+[950/965] Building C object armino/ap/CMakeFiles/__armino_ap.dir/ap_main.c.obj
+[951/965] Building C object armino/bk_smart_config/CMakeFiles/__armino_bk_smart_config.dir/src/core/bk_smart_config_core.c.obj
+[952/965] Building C object armino/audio_engine/CMakeFiles/__armino_audio_engine.dir/audio_engine.c.obj
+[953/965] Linking C static library armino/audio_engine/libaudio_engine.a
+[954/965] Building C object armino/network_transfer/CMakeFiles/__armino_network_transfer.dir/agora_rtc/agora_agent_engine.c.obj
+[955/965] Building C object armino/network_transfer/CMakeFiles/__armino_network_transfer.dir/agora_rtc/bk_agora_api.c.obj
+[956/965] Linking C static library armino/network_transfer/libnetwork_transfer.a
+[957/965] Linking C static library armino/bk_smart_config/libbk_smart_config.a
+[958/965] Building C object armino/bk_app_event/CMakeFiles/__armino_bk_app_event.dir/app_event.c.obj
+[959/965] Linking C static library armino/bk_app_event/libbk_app_event.a
+[960/965] Linking C static library armino/video_engine/libvideo_engine.a
+[961/965] Linking C static library armino/bk_key_app/libbk_key_app.a
+[962/965] Linking C static library armino/ap/libap.a
+[963/965] Linking C executable app.elf
+/home/nick/.local/opt/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/bin/ld: missing --end-group; added as last command line option
+[964/965] Generating binary image from built executable
+[965/965] cd /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap && /usr/bin/python3 /home/nick/armino/bk_avdk_smp/tools/build_tools/map_helper.py /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/app.map
+['/home/nick/armino/bk_avdk_smp/tools/build_tools/map_helper.py', '/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/app.map']
+Executing action: all (aliases: build)
+Running ninja in directory /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap
+Executing "ninja all"...
+Done
+Found all libs in /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/armino_as_lib
+make[2]: Leaving directory '/home/nick/armino/bk_avdk_smp/ap'
+make[2]: Entering directory '/home/nick/armino/bk_avdk_smp/cp'
+build bk7258
+Changing ARMINO_PATH environment variable to: /home/nick/armino/bk_avdk_smp
+/home/nick/armino/bk_avdk_smp/tools/build_tools/armino:366: DeprecationWarning: 'MultiCommand' is deprecated and will be removed in Click 9.0. Use 'Group' instead.
+  class CLI(click.MultiCommand):
+-- Found Git: /usr/bin/git (found version "2.34.1") 
+-- [32mARMINO_TOOLS_PATH is /home/nick/armino/bk_avdk_smp/tools[m
+-- [32mLIB_HASH IS "a163116e941f84bcc62fb4847e97e2e7"[m
+-- [32mglobal toolchain file: /home/nick/armino/bk_avdk_smp/cp/middleware/soc/bk7258/toolchain-bk7258.cmake[m
+-- The C compiler identification is GNU 10.3.1
+-- The CXX compiler identification is GNU 10.3.1
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- [32mBuilding Beken ARMINO components for target bk7258[m
+-- enter check_verify_env_varible
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/components_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/middleware_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/projects_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/properties_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/extra_kconfigs.in
+warning: The int symbol UART_ATE_PORT (defined at /home/nick/armino/bk_avdk_smp/cp/middleware/driver/uart/Kconfig:31) is being evaluated in a logical context somewhere. It will always evaluate to n.
+Loading defaults file /home/nick/armino/bk_avdk_smp/cp/middleware/soc/bk7258/bk7258.defconfig...
+-- enter check_verify_env_varible
+WARINIG bt_host_exist 0
+WARINIG bt_host_basename .a
+WARINIG bt_controller_basename libbluetooth_controller_controller_only_dual.a
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/cp/middleware/driver/jpeg_enc' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/cp/components/bk_pm/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/cp/components/controller_if/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/cp/components/wpa_supplicant-2.10/include/bk_private' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/cp/components/bk_net/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/cp/components/bk_download/include' is not a directory.[m
+-- bk_libs and toolchain version verify success...
+-- enter check_verify_env_varible
+-- [32m[Select ld file]: /home/nick/armino/bk_avdk_smp/cp/middleware/soc/bk7258/bk7258_bsp.ld.[m
+-- [32mAdding linker script /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/armino/bk7258/bk7258_out.ld[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/cp/components/at_server/atsvr_cmd' is not a directory.[m
+Check defconfig: /home/nick/armino/bk_avdk_smp/cp/middleware/soc/bk7258/bk7258.defconfig
+-- [32mComponents: adc_key app at at_server base64 bk7258 bk_adapter bk_ate bk_bluetooth bk_cli bk_common bk_download bk_event bk_httpc bk_init bk_libs bk_log bk_netif bk_phy bk_pm bk_ps bk_rtos bk_startup bk_system bk_uid bk_wifi bt cm33 cmsis common compal console controller_if coredump cp driver easy_flash embeded_gcov hmac_sha_256 include iperf json key_handle lwip_intf_v2_1 mesh os os_source part_table partitions psa_mbedtls release saradc_intf temp_detect tfm touch uart_debug unity utf8 vnd_cal webclient wpa_supplicant-2.10[m
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258
+Executing action: set-target
+Build directory '/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258' not found. Nothing to clean.
+Running cmake in directory /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258
+Executing "cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DBEKEN_PLATFORM=1 -DARMINO_SOC=bk7258 -DCCACHE_ENABLE=0 /home/nick/armino/bk_solution_ai/projects/beken_genie"...
+Done
+Changing ARMINO_PATH environment variable to: /home/nick/armino/bk_avdk_smp
+/home/nick/armino/bk_avdk_smp/tools/build_tools/armino:366: DeprecationWarning: 'MultiCommand' is deprecated and will be removed in Click 9.0. Use 'Group' instead.
+  class CLI(click.MultiCommand):
+[1/619] armino ====> gen file /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/project_elf_src.c...
+[2/619] Generating _build/security.h
+DEBUG:root:parse csv_file=ppc.csv
+DEBUG:root:ppc.csv support prefered csv fields
+DEBUG:root:parse csv_file=gpio_dev.csv
+DEBUG:root:gpio_dev.csv support prefered csv fields
+DEBUG:root:Create _ppc.h
+DEBUG:root:Create tfm_hal_ppc.h
+DEBUG:root:parse csv_file=mpc.csv
+DEBUG:root:mpc.csv support prefered csv fields
+DEBUG:root:Create _mpc.h
+DEBUG:root:parse csv_file=security.csv
+DEBUG:root:security.csv missing Field sig_verify_en
+DEBUG:root:Create security.h
+DEBUG:root:parse csv_file=ota.csv
+DEBUG:root:Field encrypt of ota.csv not supported
+DEBUG:root:parse csv_file=security.csv
+DEBUG:root:security.csv missing Field sig_verify_en
+DEBUG:root:Create _ota.h
+DEBUG:root:Create _otp.h
+DEBUG:root:Create _otp.c
+DEBUG:root:parse csv_file=ota.csv
+DEBUG:root:Field encrypt of ota.csv not supported
+[3/619] Generating linker script...
+[4/619] Building C object CMakeFiles/app.elf.dir/project_elf_src.c.obj
+[5/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/portable/Common/mpu_wrappers.c.obj
+[6/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/croutine.c.obj
+[7/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/list.c.obj
+[8/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/portable/GCC/ARM_CM33_NTZ/non_secure/portasm.c.obj
+[9/619] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/system_bk7236xx.c.obj
+[10/619] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/str_arch.c.obj
+[11/619] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/rtos_ext.c.obj
+[12/619] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/arm.c.obj
+[13/619] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/v10/rtos_debug.c.obj
+[14/619] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/platform_stub.c.obj
+[15/619] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/pthread_local_storage.c.obj
+[16/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/event_groups.c.obj
+[17/619] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/stack_base.c.obj
+[18/619] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/jump.c.obj
+[19/619] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/os/freertos/cpu.c.obj
+[20/619] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/arch_delay.c.obj
+[21/619] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/dwt.c.obj
+[22/619] Building C object armino/bk_log/CMakeFiles/__armino_bk_log.dir/log.c.obj
+[23/619] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/fpb.c.obj
+[24/619] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/mpu.c.obj
+[25/619] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/mem_arch.c.obj
+[26/619] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_env_legacy_wl.c.obj
+[27/619] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/bk_ef.c.obj
+[28/619] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/easyflash.c.obj
+[29/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/timers.c.obj
+[30/619] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/arch_interrupt.c.obj
+[31/619] Building C object armino/utf8/CMakeFiles/__armino_utf8.dir/conv_utf8.c.obj
+[32/619] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/startup_bk7236.c.obj
+[33/619] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_env_legacy.c.obj
+[34/619] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_iap.c.obj
+[35/619] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_log.c.obj
+[36/619] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_utils.c.obj
+[37/619] Building C object armino/base64/CMakeFiles/__armino_base64.dir/base_64.c.obj
+[38/619] Building C object armino/coredump/CMakeFiles/__armino_coredump.dir/cm_backtrace/cm_backtrace.c.obj
+[39/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/cipher_wrap.c.obj
+[40/619] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/trap_base.c.obj
+[41/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/portable/GCC/ARM_CM33_NTZ/non_secure/port.c.obj
+[42/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_end.c.obj
+[43/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/portable/MemMang/heap_4.c.obj
+[44/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_dbl.c.obj
+[45/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/stream_buffer.c.obj
+[46/619] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/port/ef_port.c.obj
+[47/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_file.c.obj
+[48/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_rem.c.obj
+[49/619] Building C object armino/unity/CMakeFiles/__armino_unity.dir/extras/fixture/src/unity_fixture.c.obj
+[50/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_lit.c.obj
+[51/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/queue.c.obj
+[52/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_dstr.c.obj
+[53/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_cmd.c.obj
+[54/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_str.c.obj
+[55/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_int.c.obj
+[56/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/dhm.c.obj
+[57/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_date.c.obj
+[58/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509_create.c.obj
+[59/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_utils.c.obj
+[60/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/entropy_poll.c.obj
+[61/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/cipher.c.obj
+[62/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_hashtable.c.obj
+[63/619] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/v10/rtos_pub.c.obj
+[64/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509_crl.c.obj
+[65/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/mbedtls/library/ecp_curves.c.obj
+[66/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ecdh.c.obj
+[67/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto.c.obj
+[68/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/src/tls_mem.c.obj
+[69/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_client.c.obj
+[70/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/src/tls_hardware.c.obj
+[71/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/mbedtls/library/platform.c.obj
+[72/619] Building C object armino/bk_phy/CMakeFiles/__armino_bk_phy.dir/src/bk_phy_adapter.c.obj
+[73/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/md.c.obj
+[74/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ecdsa.c.obj
+[75/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pkcs7.c.obj
+[76/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_rex.c.obj
+[77/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ctr_drbg.c.obj
+[78/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/tests/src/certs.c.obj
+[79/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509write_csr.c.obj
+[80/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/mbedtls/library/threading.c.obj
+[81/619] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_env.c.obj
+[82/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509_csr.c.obj
+[83/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509write.c.obj
+[84/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509write_crt.c.obj
+[85/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/mbedtls/programs/test/selftest.c.obj
+[86/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_cache.c.obj
+[87/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_cookie.c.obj
+[88/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/mps_reader.c.obj
+[89/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/mps_trace.c.obj
+[90/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/src/tls_connect.c.obj
+[91/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls_port/mbedtls/library/net_sockets.c.obj
+[92/619] Building C object armino/unity/CMakeFiles/__armino_unity.dir/src/unity.c.obj
+[93/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/oid.c.obj
+[94/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_debug_helpers_generated.c.obj
+[95/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_ticket.c.obj
+[96/619] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/argtable3.c.obj
+[97/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls12_server.c.obj
+[98/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/sha512.c.obj
+[99/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls13_keys.c.obj
+[100/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls13_client.c.obj
+[101/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls13_generic.c.obj
+[102/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pkparse.c.obj
+[103/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pk.c.obj
+[104/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/aesni.c.obj
+[105/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/rsa.c.obj
+[106/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/aria.c.obj
+[107/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls13_server.c.obj
+[108/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pk_wrap.c.obj
+[109/619] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_v10/tasks.c.obj
+[110/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/camellia.c.obj
+[111/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_ciphersuites.c.obj
+[112/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/debug.c.obj
+[113/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/chacha20.c.obj
+[114/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/chachapoly.c.obj
+[115/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ecjpake.c.obj
+[116/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_client.c.obj
+[117/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/des.c.obj
+[118/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/base64.c.obj
+[119/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ecp_curves_new.c.obj
+[120/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/error.c.obj
+[121/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/hmac_drbg.c.obj
+[122/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/asn1write.c.obj
+[123/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/asn1parse.c.obj
+[124/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/constant_time.c.obj
+[125/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ripemd160.c.obj
+[126/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/bignum.c.obj
+[127/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ccm.c.obj
+[128/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/sha3.c.obj
+[129/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/entropy.c.obj
+[130/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_rsa.c.obj
+[131/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_ffdh.c.obj
+[132/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/aes.c.obj
+[133/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_ecp.c.obj
+[134/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509.c.obj
+[135/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pkcs12.c.obj
+[136/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/gcm.c.obj
+[137/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/poly1305.c.obj
+[138/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls12_client.c.obj
+[139/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ecp.c.obj
+[140/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_util.c.obj
+[141/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/md5.c.obj
+[142/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/rsa_alt_helpers.c.obj
+[143/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/bignum_core.c.obj
+[144/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_slot_management.c.obj
+[145/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_cipher.c.obj
+[146/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pem.c.obj
+[147/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_hash.c.obj
+[148/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/nist_kw.c.obj
+[149/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_mac.c.obj
+[150/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/x509_crt.c.obj
+[151/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_aead.c.obj
+[152/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/platform_util.c.obj
+[153/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_se.c.obj
+[154/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_driver_wrappers_no_static.c.obj
+[155/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/hci/hci_distinguish.c.obj
+[156/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bk_a2dp_api.c.obj
+[157/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_pake.c.obj
+[158/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/psa_crypto_storage.c.obj
+[159/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pkwrite.c.obj
+[160/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/sha256.c.obj
+[161/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/pkcs5.c.obj
+[162/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bk_cli_ble.c.obj
+[163/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_hidh_export_api.c.obj
+[164/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_spp_export_api.c.obj
+[165/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_main.c.obj
+[166/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/feat_config/bt_feature_config.c.obj
+[167/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/hci/hal_hci_core.c.obj
+[168/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_l2cap_export_api.c.obj
+[169/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/cmac.c.obj
+[170/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bk_hfp_api.c.obj
+[171/619] Building C object armino/temp_detect/CMakeFiles/__armino_temp_detect.dir/bk_sensor.c.obj
+[172/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_hidd_export_api.c.obj
+[173/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_config.c.obj
+[174/619] Building C object armino/bk_phy/CMakeFiles/__armino_bk_phy.dir/src/bk_phy_api.c.obj
+[175/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/hci/hci_parse.c.obj
+[176/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/bt_gap_export_api.c.obj
+[177/619] Building C object armino/temp_detect/CMakeFiles/__armino_temp_detect.dir/cli_temp_detect.c.obj
+[178/619] Building C object armino/bk_phy/CMakeFiles/__armino_bk_phy.dir/src/cli_phy.c.obj
+[179/619] Building C object armino/bk_phy/CMakeFiles/__armino_bk_phy.dir/src/bk_phy_server.c.obj
+[180/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_driver_common.c.obj
+[181/619] Building C object armino/bk_phy/CMakeFiles/__armino_bk_phy.dir/src/bk_rf_adapter.c.obj
+[182/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/reset_reason/reset_reason.c.obj
+[183/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/ipc/src/bt_ipc_core.c.obj
+[184/619] Building C object armino/bk_phy/CMakeFiles/__armino_bk_phy.dir/src/bk_phy_notify.c.obj
+[185/619] Building C object armino/temp_detect/CMakeFiles/__armino_temp_detect.dir/volt_detect.c.obj
+[186/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_bt_driver.c.obj
+[187/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_int_driver.c.obj
+[188/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_driver.c.obj
+[189/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_clock_driver.c.obj
+[190/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/common/driver.c.obj
+[191/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/icu/interrupt_base.c.obj
+[192/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/common/drv_model.c.obj
+[193/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_psram_driver.c.obj
+[194/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/common/dd.c.obj
+[195/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_video_driver.c.obj
+[196/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/api_msg.c.obj
+[197/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_audio_driver.c.obj
+[198/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/icu/icu_driver.c.obj
+[199/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_wifi_driver.c.obj
+[200/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/cli_sadc_api.c.obj
+[201/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/cli_adc_api.c.obj
+[202/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/adc_cmd_api.c.obj
+[203/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pmu/aon_pmu_driver.c.obj
+[204/619] Building C object armino/temp_detect/CMakeFiles/__armino_temp_detect.dir/temp_detect.c.obj
+[205/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/uart/uart_statis.c.obj
+[206/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/adc_statis.c.obj
+[207/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/sha1.c.obj
+[208/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/api/ble_gap_export_api.c.obj
+[209/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/wdt/wdt_driver.c.obj
+[210/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/saradc_notify.c.obj
+[211/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_ps_driver.c.obj
+[212/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/aon_wdt/aon_wdt_driver.c.obj
+[213/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_ctrl.c.obj
+[214/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_touch_driver.c.obj
+[215/619] Building C object armino/bk_bluetooth/CMakeFiles/__armino_bk_bluetooth.dir/soc/bk7236/bluetooth.c.obj
+[216/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_tls.c.obj
+[217/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/rosc_32k.c.obj
+[218/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/rosc_ppm.c.obj
+[219/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/low_pwr_core.c.obj
+[220/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/irda/irda.c.obj
+[221/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/efuse/efuse_driver.c.obj
+[222/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/trng/trng_driver.c.obj
+[223/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/chip_support/chip_support.c.obj
+[224/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/saradc_server.c.obj
+[225/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_bypass.c.obj
+[226/619] Building C object armino/psa_mbedtls/CMakeFiles/__armino_psa_mbedtls.dir/mbedtls/library/ssl_msg.c.obj
+[227/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/pwr_clk.c.obj
+[228/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_partition.c.obj
+[229/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_notify.c.obj
+[230/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_svr_test.c.obj
+[231/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/low_pwr_misc.c.obj
+[232/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/timer/timer_driver.c.obj
+[233/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/dsp/dsp.c.obj
+[234/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/gpio/gpio_driver_base.c.obj
+[235/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mbox0_adapter.c.obj
+[236/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mb_chnl_buff.c.obj
+[237/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/uart/uart_driver.c.obj
+[238/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/bk_api_rpc_server.c.obj
+[239/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_driver_ext.c.obj
+[240/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/psram/psram_driver.c.obj
+[241/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/bk_api_ipc_test.c.obj
+[242/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/adc_driver.c.obj
+[243/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mbox0_drv.c.obj
+[244/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/spinlock/spinlock.c.obj
+[245/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/touch/touch_driver_v1_1.c.obj
+[246/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/bk7258/interrupt_statis.c.obj
+[247/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_server.c.obj
+[248/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/uart/printf.c.obj
+[249/619] Building C object armino/bk_pm/CMakeFiles/__armino_bk_pm.dir/pm_model.c.obj
+[250/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mb_ipc_cmd.c.obj
+[251/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mb_ipc_heartbeat.c.obj
+[252/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/rtc/aon_rtc_driver_64bit.c.obj
+[253/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/spinlock/amp_res_lock.c.obj
+[254/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mb_uart_driver.c.obj
+[255/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/otp/otp_driver_v1_1.c.obj
+[256/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/bk_api_ipc.c.obj
+[257/619] Building C object armino/bk_pm/CMakeFiles/__armino_bk_pm.dir/low_vol.c.obj
+[258/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_driver.c.obj
+[259/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/ckmn/ckmn_driver.c.obj
+[260/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/bk7258/gpio_driver.c.obj
+[261/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/bk7258/interrupt.c.obj
+[262/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/bk_patch/signal.c.obj
+[263/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mailbox_channel.c.obj
+[264/619] Building C object armino/controller_if/CMakeFiles/__armino_controller_if.dir/cif_co_list.c.obj
+[265/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/general_dma/dma_driver.c.obj
+[266/619] Building C object armino/bk_pm/CMakeFiles/__armino_bk_pm.dir/pm_misc.c.obj
+[267/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/bk_patch/ddrv.c.obj
+[268/619] Building C object armino/controller_if/CMakeFiles/__armino_controller_if.dir/cif_wifi_dp.c.obj
+[269/619] Building C object armino/controller_if/CMakeFiles/__armino_controller_if.dir/cif_main.c.obj
+[270/619] Building C object armino/controller_if/CMakeFiles/__armino_controller_if.dir/cif_ipc.c.obj
+[271/619] Building C object armino/controller_if/CMakeFiles/__armino_controller_if.dir/cif_ps.c.obj
+[272/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/mailbox/mb_ipc.c.obj
+[273/619] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sdmadc/sdmadc_driver.c.obj
+[274/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/bk_patch/sk_intf.c.obj
+[275/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/bk_patch/fake_socket.c.obj
+[276/619] Building C object armino/controller_if/CMakeFiles/__armino_controller_if.dir/cif_mem_mgmt.c.obj
+[277/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ap_mlme.c.obj
+[278/619] Building C object armino/controller_if/CMakeFiles/__armino_controller_if.dir/cif_wifi_api.c.obj
+[279/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ap_list.c.obj
+[280/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ap_config.c.obj
+[281/619] Building C object armino/controller_if/CMakeFiles/__armino_controller_if.dir/cif_cntrl.c.obj
+[282/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/tkip_countermeasures.c.obj
+[283/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ieee802_11_shared.c.obj
+[284/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ieee802_11_auth.c.obj
+[285/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/pmksa_cache_auth.c.obj
+[286/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/hostapd/main_none.c.obj
+[287/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ieee802_11_ht.c.obj
+[288/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ieee802_11_vht.c.obj
+[289/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/utils.c.obj
+[290/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ap_drv_ops.c.obj
+[291/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/drv_callbacks.c.obj
+[292/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ieee802_1x.c.obj
+[293/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/hw_features.c.obj
+[294/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/wpa_auth_ie.c.obj
+[295/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/common/ocv.c.obj
+[296/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/drivers/drivers.c.obj
+[297/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/sta_info.c.obj
+[298/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/wpa_auth_glue.c.obj
+[299/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/common/wpa_psk_cache.c.obj
+[300/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/drivers/driver_common.c.obj
+[301/619] Building C object armino/bk_pm/CMakeFiles/__armino_bk_pm.dir/pm.c.obj
+[302/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/beacon.c.obj
+[303/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/wmm.c.obj
+[304/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/common/hw_features_common.c.obj
+[305/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/utils/wpa_debug.c.obj
+[306/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ieee802_11_he.c.obj
+[307/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/utils/crc32.c.obj
+[308/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/utils/wpabuf.c.obj
+[309/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/utils/os_none.c.obj
+[310/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/rsn_supp/wpa_ie.c.obj
+[311/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/bssid_ignore.c.obj
+[312/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/dfs.c.obj
+[313/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/l2_packet/l2_packet_none.c.obj
+[314/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/rsn_supp/pmksa_cache.c.obj
+[315/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/main_supplicant.c.obj
+[316/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/hostapd.c.obj
+[317/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/utils/eloop.c.obj
+[318/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/config_none.c.obj
+[319/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/wmm_ac.c.obj
+[320/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/dh_group5.c.obj
+[321/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/sme.c.obj
+[322/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/aes-siv.c.obj
+[323/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/sha1-prf.c.obj
+[324/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/common/wpa_common.c.obj
+[325/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/dh_groups.c.obj
+[326/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/op_classes.c.obj
+[327/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/utils/common.c.obj
+[328/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/ieee802_11.c.obj
+[329/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/sha256-kdf.c.obj
+[330/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/bss.c.obj
+[331/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/common/ieee802_11_common.c.obj
+[332/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/sha384-prf.c.obj
+[333/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/sha256-prf.c.obj
+[334/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/notify.c.obj
+[335/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/drivers/driver_beken.c.obj
+[336/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/wpas_glue.c.obj
+[337/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/sha384-kdf.c.obj
+[338/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/sha512-prf.c.obj
+[339/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/port/sys_arch.c.obj
+[340/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/tls_none.c.obj
+[341/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/sha512-kdf.c.obj
+[342/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/ctrl_iface.c.obj
+[343/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/ap/wpa_auth.c.obj
+[344/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/wnm_sta.c.obj
+[345/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/apps/mdns/mdns.c.obj
+[346/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/api_lib.c.obj
+[347/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/port/wlanif.c.obj
+[348/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/netbuf.c.obj
+[349/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/err.c.obj
+[350/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/common/dragonfly.c.obj
+[351/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/netifapi.c.obj
+[352/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/tcpip.c.obj
+[353/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/autoip.c.obj
+[354/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ip.c.obj
+[355/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/init.c.obj
+[356/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/inet_chksum.c.obj
+[357/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/netdb.c.obj
+[358/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/def.c.obj
+[359/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/inet6.c.obj
+[360/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/icmp6.c.obj
+[361/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/ethip6.c.obj
+[362/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/dhcp6.c.obj
+[363/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/apps/ping/ping.c.obj
+[364/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/icmp.c.obj
+[365/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/ip4_napt.c.obj
+[366/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/wpa_scan.c.obj
+[367/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/etharp.c.obj
+[368/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/igmp.c.obj
+[369/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/rsn_supp/wpa.c.obj
+[370/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/dns.c.obj
+[371/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/ip6_addr.c.obj
+[372/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/ip6.c.obj
+[373/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/ip6_frag.c.obj
+[374/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/nd6.c.obj
+[375/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv6/mld6.c.obj
+[376/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/ip4_addr.c.obj
+[377/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/stats.c.obj
+[378/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/mem.c.obj
+[379/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/port/net.c.obj
+[380/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/raw.c.obj
+[381/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/config.c.obj
+[382/619] Building C object armino/bk_adapter/CMakeFiles/__armino_bk_adapter.dir/lib_adapter.c.obj
+[383/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/sys.c.obj
+[384/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/ip4_frag.c.obj
+[385/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/memp.c.obj
+[386/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/debug.c.obj
+[387/619] Building C object armino/uart_debug/CMakeFiles/__armino_uart_debug.dir/command_ate_adc.c.obj
+[388/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/ip4.c.obj
+[389/619] Building C object armino/uart_debug/CMakeFiles/__armino_uart_debug.dir/command_ate.c.obj
+[390/619] Building C object armino/bk_netif/CMakeFiles/__armino_bk_netif.dir/bk_at_netif.c.obj
+[391/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/timeouts.c.obj
+[392/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/events.c.obj
+[393/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/dhcpd/dhcp-server-main.c.obj
+[394/619] Building C object armino/uart_debug/CMakeFiles/__armino_uart_debug.dir/command_ate_vdddig.c.obj
+[395/619] Building C object armino/uart_debug/CMakeFiles/__armino_uart_debug.dir/command_ate_audio.c.obj
+[396/619] Building C object armino/uart_debug/CMakeFiles/__armino_uart_debug.dir/command_ate_memcheck.c.obj
+[397/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/netif.c.obj
+[398/619] Building C object armino/uart_debug/CMakeFiles/__armino_uart_debug.dir/cmd_help.c.obj
+[399/619] Building C object armino/uart_debug/CMakeFiles/__armino_uart_debug.dir/command_table.c.obj
+[400/619] Building C object armino/bk_netif/CMakeFiles/__armino_bk_netif.dir/bk_netif.c.obj
+[401/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/pbuf.c.obj
+[402/619] Building C object armino/uart_debug/CMakeFiles/__armino_uart_debug.dir/udebug.c.obj
+[403/619] Building C object armino/uart_debug/CMakeFiles/__armino_uart_debug.dir/cmd_reg.c.obj
+[404/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/phy.c.obj
+[405/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/ipv4/dhcp.c.obj
+[406/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/bk_workqueue.c.obj
+[407/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/net_param.c.obj
+[408/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/crypto/crypto_mbedtls.c.obj
+[409/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ethernet.c.obj
+[410/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/pbuf.c.obj
+[411/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/src/common/sae.c.obj
+[412/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/udp.c.obj
+[413/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/tcp_out.c.obj
+[414/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rw_msdu.c.obj
+[415/619] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/printf.c.obj
+[416/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rwnx_misc.c.obj
+[417/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/dhcpd/dhcp-server.c.obj
+[418/619] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/mac.c.obj
+[419/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/lsig_monitor.c.obj
+[420/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/tcp_in.c.obj
+[421/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rw_ieee80211.c.obj
+[422/619] Building C object armino/uart_debug/CMakeFiles/__armino_uart_debug.dir/command_line.c.obj
+[423/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rwm_proto.c.obj
+[424/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rwnx_td.c.obj
+[425/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/api/sockets.c.obj
+[426/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rw_tx_buffering.c.obj
+[427/619] Building C object armino/iperf/CMakeFiles/__armino_iperf.dir/iperf.c.obj
+[428/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/sa_ap.c.obj
+[429/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/sa_station.c.obj
+[430/619] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/core/tcp.c.obj
+[431/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/skbuff.c.obj
+[432/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rwnx_utils.c.obj
+[433/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/bk_wifi_adapter.c.obj
+[434/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_frame.c.obj
+[435/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_netif.c.obj
+[436/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rwnx_rx.c.obj
+[437/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_init.c.obj
+[438/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/hostapd_intf.c.obj
+[439/619] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/os/freertos/tick.c.obj
+[440/619] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/printf_base.c.obj
+[441/619] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/bk_system_at.c.obj
+[442/619] Building C object armino/vnd_cal/CMakeFiles/__armino_vnd_cal.dir/vnd_cal.c.obj
+[443/619] Building C object armino/bk_ate/CMakeFiles/__armino_bk_ate.dir/ate.c.obj
+[444/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rwnx_tx.c.obj
+[445/619] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/delay.c.obj
+[446/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rw_msg_rx.c.obj
+[447/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/soft_encrypt.c.obj
+[448/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_mico.c.obj
+[449/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_api.c.obj
+[450/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_common.c.obj
+[451/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rw_task.c.obj
+[452/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rwnx_txq.c.obj
+[453/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_event.c.obj
+[454/619] Building C object armino/bk_init/CMakeFiles/__armino_bk_init.dir/components_init.c.obj
+[455/619] Building C object armino/bk_init/CMakeFiles/__armino_bk_init.dir/bk_init.c.obj
+[456/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_iperf.c.obj
+[457/619] Building C object armino/bk_system/CMakeFiles/__armino_bk_system.dir/reboot.c.obj
+[458/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_timer.c.obj
+[459/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_flash.c.obj
+[460/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_rpc.c.obj
+[461/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_gpio.c.obj
+[462/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_os.c.obj
+[463/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_fpb.c.obj
+[464/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_mem.c.obj
+[465/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_exception.c.obj
+[466/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rw_msg_tx.c.obj
+[467/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_efuse.c.obj
+[468/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_misc.c.obj
+[469/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_wdt.c.obj
+[470/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_dma.c.obj
+[471/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_touch.c.obj
+[472/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_trng.c.obj
+[473/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_at.c.obj
+[474/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_uart.c.obj
+[475/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_reg.c.obj
+[476/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_wpa_cmd.c.obj
+[477/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_lwip.c.obj
+[478/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/rpc_client_gpio.c.obj
+[479/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/psram_ll.c.obj
+[480/619] Building C object armino/wpa_supplicant-2.10/CMakeFiles/__armino_wpa_supplicant-2.10.dir/wpa_supplicant/wpa_supplicant.c.obj
+[481/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_uid.c.obj
+[482/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_flash_perf.c.obj
+[483/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_main.c.obj
+[484/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_easyflash.c.obj
+[485/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_dwt.c.obj
+[486/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/timer_hal_debug.c.obj
+[487/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/rwnx_params.c.obj
+[488/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_netif.c.obj
+[489/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/icu_ll.c.obj
+[490/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/dma_ll.c.obj
+[491/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_interrupt.c.obj
+[492/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/gpio_ll.c.obj
+[493/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/timer_ll.c.obj
+[494/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/mpu_cfg.c.obj
+[495/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/dma_hal_debug.c.obj
+[496/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/gpio_hal_debug.c.obj
+[497/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/uart_ll.c.obj
+[498/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/trng_ll.c.obj
+[499/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/wdt_ll.c.obj
+[500/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/trng_hal_debug.c.obj
+[501/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/icu_hal_debug.c.obj
+[502/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/wdt_hal_debug.c.obj
+[503/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/efuse_hal_debug.c.obj
+[504/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/efuse_ll.c.obj
+[505/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/timer_hal.c.obj
+[506/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/spi_ll.c.obj
+[507/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_pwr.c.obj
+[508/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/shell_mailbox_ipc.c.obj
+[509/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/uart_hal_debug.c.obj
+[510/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/calendar_hal_debug.c.obj
+[511/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/spi_hal_debug.c.obj
+[512/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/sys_pm_hal_debug.c.obj
+[513/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_psram.c.obj
+[514/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_flash_test.c.obj
+[515/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/calendar_ll.c.obj
+[516/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/flash_hal_debug.c.obj
+[517/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/flash_ll.c.obj
+[518/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_aon_rtc.c.obj
+[519/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/shell_uart.c.obj
+[520/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_puf.c.obj
+[521/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/adc_hal_debug.c.obj
+[522/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/sdmadc_hal_debug.c.obj
+[523/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_ckmn.c.obj
+[524/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/aon_rtc_hal_debug.c.obj
+[525/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/sys_pm_hal_ctrl.c.obj
+[526/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/lin_ll.c.obj
+[527/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/sdio_hal_debug.c.obj
+[528/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/ckmn_ll.c.obj
+[529/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/ckmn_hal_debug.c.obj
+[530/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/icu_hal.c.obj
+[531/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/adc_ll.c.obj
+[532/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/lin_hal_debug.c.obj
+[533/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/aon_wdt_hal.c.obj
+[534/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/aon_pmu_hal_debug.c.obj
+[535/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/sys_clock_hal_debug.c.obj
+[536/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/qspi_hal_debug.c.obj
+[537/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/flash_hal.c.obj
+[538/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/trng_hal.c.obj
+[539/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/wdt_hal.c.obj
+[540/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/aon_pmu_hal.c.obj
+[541/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/i2s_hal.c.obj
+[542/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/dma_hal.c.obj
+[543/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/efuse_hal.c.obj
+[544/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/sdmadc_hal.c.obj
+[545/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/timer_hal.c.obj
+[546/619] Building C object armino/bk_startup/CMakeFiles/__armino_bk_startup.dir/freertos/rtos_init.c.obj
+[547/619] Building C object armino/bk_common/CMakeFiles/__armino_bk_common.dir/bk_crc.c.obj
+[548/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/spi_hal.c.obj
+[549/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/mbox0_hal.c.obj
+[550/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/ckmn_hal.c.obj
+[551/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/otp_hal.c.obj
+[552/619] Building C object armino/bk_common/CMakeFiles/__armino_bk_common.dir/bk_feature.c.obj
+[553/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/uart_hal.c.obj
+[554/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/aon_rtc_hal_64bit.c.obj
+[555/619] Linking C static library armino/bk_common/libbk_common.a
+[556/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/psram_hal.c.obj
+[557/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/adc_hal.c.obj
+[558/619] Building C object armino/bk_uid/CMakeFiles/__armino_bk_uid.dir/bk_uid_adaptor.c.obj
+[559/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/sys_hal_debug.c.obj
+[560/619] Building C object armino/at_server/CMakeFiles/__armino_at_server.dir/_at_server_port/atsvr_core.c.obj
+[561/619] Building C object armino/at_server/CMakeFiles/__armino_at_server.dir/at_server.c.obj
+[562/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/cli_wifi.c.obj
+[563/619] Building C object armino/bk_uid/CMakeFiles/__armino_bk_uid.dir/bk_uid.c.obj
+[564/619] Building C object armino/at_server/CMakeFiles/__armino_at_server.dir/_at_server_port/atsvr_port.c.obj
+[565/619] Building C object armino/cp/CMakeFiles/__armino_cp.dir/cp_main.c.obj
+[566/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/sys_pm_hal.c.obj
+[567/619] Building C object armino/bk_event/CMakeFiles/__armino_bk_event.dir/event.c.obj
+[568/619] Linking C static library armino/bk_event/libbk_event.a
+[569/619] Building C object armino/common/CMakeFiles/__armino_common.dir/hal/gpio_hal.c.obj
+[570/619] Building C object armino/at_server/CMakeFiles/__armino_at_server.dir/at_task.c.obj
+[571/619] Building C object armino/bk_startup/CMakeFiles/__armino_bk_startup.dir/system_main.c.obj
+[572/619] Building C object armino/touch/CMakeFiles/__armino_touch.dir/touch_demo.c.obj
+[573/619] Building C object armino/at_server/CMakeFiles/__armino_at_server.dir/_at_server/_at_server.c.obj
+[574/619] Building C object armino/hmac_sha_256/CMakeFiles/__armino_hmac_sha_256.dir/pbkdf2_sha256.c.obj
+[575/619] Linking C static library armino/bk_startup/libbk_startup.a
+[576/619] Building C object armino/bk_cli/CMakeFiles/__armino_bk_cli.dir/shell_task.c.obj
+[577/619] Linking C static library armino/common/libcommon.a
+[578/619] Building C object armino/at_server/CMakeFiles/__armino_at_server.dir/at_server_func/_atsvr_func.c.obj
+[579/619] Building C object armino/bk_wifi/CMakeFiles/__armino_bk_wifi.dir/src/wifi_v2.c.obj
+[580/619] Building C object armino/bk7258/CMakeFiles/__armino_bk7258.dir/hal/sys_hal.c.obj
+[581/619] Linking C static library armino/bk7258/libbk7258.a
+[582/619] Linking C static library armino/bk_cli/libbk_cli.a
+[583/619] Linking C static library armino/bk_init/libbk_init.a
+[584/619] Linking C static library armino/vnd_cal/libvnd_cal.a
+[585/619] Linking C static library armino/bk_ate/libbk_ate.a
+[586/619] Linking C static library armino/iperf/libiperf.a
+[587/619] Linking C static library armino/bk_system/libbk_system.a
+[588/619] Linking C static library armino/bk_wifi/libbk_wifi.a
+[589/619] Linking C static library armino/uart_debug/libuart_debug.a
+[590/619] Linking C static library armino/bk_adapter/libbk_adapter.a
+[591/619] Linking C static library armino/bk_netif/libbk_netif.a
+[592/619] Linking C static library armino/lwip_intf_v2_1/liblwip_intf_v2_1.a
+[593/619] Linking C static library armino/wpa_supplicant-2.10/libwpa_supplicant-2.10.a
+[594/619] Linking C static library armino/controller_if/libcontroller_if.a
+[595/619] Linking C static library armino/bk_pm/libbk_pm.a
+[596/619] Linking C static library armino/driver/libdriver.a
+[597/619] Linking C static library armino/bk_phy/libbk_phy.a
+[598/619] Linking C static library armino/temp_detect/libtemp_detect.a
+[599/619] Linking C static library armino/bk_bluetooth/libbk_bluetooth.a
+[600/619] Linking C static library armino/psa_mbedtls/libpsa_mbedtls.a
+[601/619] Linking C static library armino/console/libconsole.a
+[602/619] Linking C static library armino/unity/libunity.a
+[603/619] Linking C static library armino/easy_flash/libeasy_flash.a
+[604/619] Linking C static library armino/base64/libbase64.a
+[605/619] Linking C static library armino/bk_log/libbk_log.a
+[606/619] Linking C static library armino/cm33/libcm33.a
+[607/619] Linking C static library armino/cmsis/libcmsis.a
+[608/619] Linking C static library armino/coredump/libcoredump.a
+[609/619] Linking C static library armino/os_source/libos_source.a
+[610/619] Linking C static library armino/bk_rtos/libbk_rtos.a
+[611/619] Linking C static library armino/utf8/libutf8.a
+[612/619] Linking C static library armino/touch/libtouch.a
+[613/619] Linking C static library armino/cp/libcp.a
+[614/619] Linking C static library armino/hmac_sha_256/libhmac_sha_256.a
+[615/619] Linking C static library armino/bk_uid/libbk_uid.a
+[616/619] Linking C static library armino/at_server/libat_server.a
+[617/619] Linking C executable app.elf
+/home/nick/.local/opt/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/bin/ld: missing --end-group; added as last command line option
+[618/619] Generating binary image from built executable
+[619/619] cd /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258 && /usr/bin/python3 /home/nick/armino/bk_avdk_smp/tools/build_tools/map_helper.py /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/app.map
+['/home/nick/armino/bk_avdk_smp/tools/build_tools/map_helper.py', '/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/app.map']
+Executing action: all (aliases: build)
+Running ninja in directory /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258
+Executing "ninja all"...
+Done
+Found all libs in /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258/armino_as_lib
+make[2]: Leaving directory '/home/nick/armino/bk_avdk_smp/cp'
+[bk_build_package.py|INFO] Enter Armino Package
+[bk_ota_pack.py|INFO] attach ota partitions to bootloader
+[bk_packager|INFO] bk_partition workdir: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/package/tmp
+[bk_packager|INFO] load pack json: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/bk_package.json
+[bk_packager|INFO] use bk_packager_linear_crc to pack /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/package/all-app.bin
+[bk_packager|INFO] save binary to /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/package/all-app.bin
+[bk_packager|INFO] bk_partition workdir: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/package/tmp
+[bk_packager|INFO] load pack json: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/package/tmp/ota_apps_pack.json
+[bk_packager|INFO] use bk_packager_linear to pack /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/package/tmp/app_pack.bin
+[bk_packager|INFO] save binary to /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/package/tmp/app_pack.bin
+[bk_ota_pack.py|INFO] ota app size 3889104, padding len 48
+length before compress and encrypt:  3889152
+0 compress  1
+0 aes  2
+length after compress and encrypt:  2358352
+[bk_ota_pack.py|INFO] generate ota firmware app_pack.rbl
+[bk_build_summary|INFO] save build summary to /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/package/build_summary.txt
+not do qspi package
+------------------------------------------------------------
+---------------------  BUILD  SUMMARY  ---------------------
+------------------------------------------------------------
+===================== Partitions Table =====================
+Name                              Offset            Size    
+------------------------------------------------------------
+primary_bootloader              0x00000000          68K     
+primary_cp_app                  0x00011000         1428K    
+primary_ap_app                  0x00176000         2924K    
+ota                             0x00451000         3196K    
+usr_config                      0x00770000          60K     
+(unused)                        0x0077f000          492K    
+easyflash                       0x007fa000           8K     
+easyflash_ap                    0x007fc000           8K     
+sys_rf                          0x007fe000           4K     
+sys_net                         0x007ff000           4K     
+===================== APP Memory Info ======================
+>>>>>>>>>> CP
+name                     addr       size        used   usage
+------------------------------------------------------------
+FLASH                 0x02010000 0x00150000 1152556 B 83.75%
+IRAM                  0x0806ec00 0x00030b00    3456 B  1.73%
+RAM                   0x2806ec00 0x00030b00   84288 B 42.27%
+SWAP                  0x2809f800 0x00000800    2048 B100.00%
+HARDWARE_ACC          0x28010000 0x0001b000   62816 B 56.80%
+ITCM                  0x00000020 0x00003fe0   16104 B 98.48%
+DTCM                  0x20000000 0x00003fe0   15824 B 96.77%
+PSRAM_HEAP            0x60700000 0x00020000       0 B  0.00%
+<<<<<<<<<< CP
+>>>>>>>>>> AP
+name                     addr       size        used   usage
+------------------------------------------------------------
+FLASH                 0x02160000 0x002b0000 2512848 B 89.17%
+IRAM                  0x0802b000 0x00043c00    1152 B  0.42%
+SPINLOCK              0x28000000 0x00010000   33984 B 51.86%
+RAM                   0x2802b000 0x00043c00  105468 B 38.01%
+SWAP                  0x2809f800 0x00000800    2048 B100.00%
+ITCM0                 0x00000020 0x00003fe0     152 B  0.93%
+DTCM0                 0x20000004 0x00003ffc       0 B  0.00%
+ITCM1                 0x00000020 0x00003fe0       0 B  0.00%
+DTCM1                 0x20000004 0x00003ffc       0 B  0.00%
+ITCM2                 0x00000020 0x00003fe0       0 B  0.00%
+DTCM2                 0x20000004 0x00003ffc       0 B  0.00%
+PSRAM_SLAB_USER       0x60000000 0x00019000       0 B  0.00%
+PSRAM_SLAB_AUDIO      0x60019000 0x00019000       0 B  0.00%
+PSRAM_SLAB_ENCODE     0x60032000 0x0015e000       0 B  0.00%
+PSRAM_SLAB_DISPLAY    0x60190000 0x00570000       0 B  0.00%
+PSRAM_HEAP            0x60720000 0x002e0000       0 B  0.00%
+PSRAM_SECTION         0x60a00000 0x00600000   52872 B  0.84%
+<<<<<<<<<< AP
+======================= Output Info ========================
+firmware: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/package/all-app.bin
+ota binary: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/package/app_pack.rbl
+make[1]: Leaving directory '/home/nick/armino/bk_avdk_smp'

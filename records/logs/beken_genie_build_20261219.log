@@ -1,0 +1,337 @@
+"Project: beken_genie"
+"SDK_DIR: /home/nick/armino/bk_avdk_smp"
+"TARGET: bk7258"
+make bk7258 PROJECT=beken_genie PROJECT_DIR=/home/nick/armino/bk_solution_ai/projects/beken_genie BUILD_DIR=/home/nick/armino/bk_solution_ai/projects/beken_genie/build -C /home/nick/armino/bk_avdk_smp
+make[1]: Entering directory '/home/nick/armino/bk_avdk_smp'
+MAKECMDGOALS is bk7258
+ARMINO_SOC is set to bk7258
+ARMINO_TARGET is set to build
+armino project path=/home/nick/armino/bk_solution_ai/projects/beken_genie
+armino ap path=/home/nick/armino/bk_avdk_smp/ap
+armino cp path=/home/nick/armino/bk_avdk_smp/cp
+armino build path=/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie
+===================== Partitions Table =====================
+Name                              Offset            Size    
+------------------------------------------------------------
+primary_bootloader              0x00000000          68K     
+primary_cp_app                  0x00011000         1428K    
+primary_ap_app                  0x00176000         2924K    
+ota                             0x00451000         3196K    
+usr_config                      0x00770000          60K     
+(unused)                        0x0077f000          492K    
+easyflash                       0x007fa000           8K     
+easyflash_ap                    0x007fc000           8K     
+sys_rf                          0x007fe000           4K     
+sys_net                         0x007ff000           4K     
+============================================================
+make[2]: Entering directory '/home/nick/armino/bk_avdk_smp/ap'
+build bk7258_ap
+Changing ARMINO_PATH environment variable to: /home/nick/armino/bk_avdk_smp
+/home/nick/armino/bk_avdk_smp/tools/build_tools/armino:366: DeprecationWarning: 'MultiCommand' is deprecated and will be removed in Click 9.0. Use 'Group' instead.
+  class CLI(click.MultiCommand):
+-- Found Git: /usr/bin/git (found version "2.34.1") 
+-- [32mARMINO_TOOLS_PATH is /home/nick/armino/bk_avdk_smp/tools[m
+-- [32mLIB_HASH IS "41816a55bf53d8fe0b98acac07b58f04"[m
+-- [32mglobal toolchain file: /home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/toolchain-bk7258_ap.cmake[m
+-- The C compiler identification is GNU 13.4.0
+-- The CXX compiler identification is GNU 13.4.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- [32mBuilding Beken ARMINO components for target bk7258_ap[m
+-- enter check_verify_env_varible
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/components_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/middleware_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/projects_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/properties_kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/kconfigs.in
+/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/extra_kconfigs.in
+warning: ADK_AUTO_TEST_PIPELINE (defined at /home/nick/armino/bk_avdk_smp/ap/components/bk_audio/audio_pipeline/Kconfig:36) has leading or trailing whitespace in its prompt
+warning: ADK_AUTO_TEST_ELEMENT (defined at /home/nick/armino/bk_avdk_smp/ap/components/bk_audio/audio_pipeline/Kconfig:41) has leading or trailing whitespace in its prompt
+warning: ADK_AUTO_TEST_EVENT (defined at /home/nick/armino/bk_avdk_smp/ap/components/bk_audio/audio_pipeline/Kconfig:46) has leading or trailing whitespace in its prompt
+warning: HW_JPEG_DECODE_TASK_PRIORITY (defined at /home/nick/armino/bk_avdk_smp/ap/components/bk_jpeg_decoder/Kconfig:37) has 'help' but empty help text
+warning: DMA_LOGIC_CHAN_CNT (defined at /home/nick/armino/bk_avdk_smp/ap/middleware/driver/general_dma/Kconfig:6) defined with multiple prompts in single location
+warning: DMA_LOGIC_CHAN_ID_MIN (defined at /home/nick/armino/bk_avdk_smp/ap/middleware/driver/general_dma/Kconfig:12) defined with multiple prompts in single location
+warning: DIGLDO_LOW_VOLTAGE_ENABLE (defined at /home/nick/armino/bk_avdk_smp/ap/middleware/driver/pwr_clk/Kconfig:65) has leading or trailing whitespace in its prompt
+warning: default on the choice symbol LFS_THREADSAFE (defined at /home/nick/armino/bk_avdk_smp/ap/components/littlefs/Kconfig:21) will have no effect, as defaults do not affect choice symbols
+Loading defaults file /home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/bk7258_ap.defconfig...
+-- enter check_verify_env_varible
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/demo/beken/usb_host' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_wifi_driver/include' is not a directory.[m
+WARINIG bt_host_exist 1
+WARINIG bt_host_basename libbluetooth_host_dm_dual_ap.a
+-- bk_libs and toolchain version verify success...
+-- enter check_verify_env_varible
+-- [32mInclude directory '/home/nick/armino/bk_solution_ai/projects/beken_genie/main' is not a directory.[m
+-- [32m[Select ld file]: /home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/bk7258_ap_bsp.ld.[m
+-- [32mAdding linker script /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/armino/bk7258_ap/bk7258_ap_out.ld[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_audio/audio_pipeline/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_audio/audio_utils/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_dma2d/include/bk_private' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_draw_osd/include/bk_private' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_network_transfer/bk_network_service/bk_net_tcp_service' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_network_transfer/bk_network_service/bk_net_udp_service' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_network_transfer/bk_network_service/bk_net_cs2_service' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_pm/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_uvc/include' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_avdk_smp/ap/components/bk_video_player/decode' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/armino/zlib/zlib_v1_3_1' is not a directory.[m
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of off64_t
+-- Check size of off64_t - failed
+-- Looking for fseeko
+-- Looking for fseeko - found
+-- Looking for unistd.h
+-- Looking for unistd.h - found
+CMake Warning (dev) at /home/nick/armino/bk_avdk_smp/ap/components/bk_thirdparty/zlib/zlib_v1_3_1/CMakeLists.txt:175 (add_library):
+  ADD_LIBRARY called with SHARED option but the target platform does not
+  support dynamic linking.  Building a STATIC library instead.  This may lead
+  to problems.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- agora iot sdk:libagora-cjson.a
+-- agora iot sdk:librtsa.a
+-- [32mInclude directory '/home/nick/armino/bk_solution_ai/components/network_transfer/common' is not a directory.[m
+-- [32mInclude directory '/home/nick/armino/bk_solution_ai/projects/beken_genie/ap/include' is not a directory.[m
+Check defconfig: /home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/bk7258_ap.defconfig
+-- [32mComponents: VolcEngineRTCLite aac_encoder acc_decoder adc_key aec_algorithm aec_v3_algorithm agc_algorithm agora-iot-sdk ap app array_stream at_server audio_engine audio_pipeline audio_play audio_record audio_utils avdk_utils base64 bk7258_ap bk_adapter bk_app_event bk_asr_service bk_aud_param_ctrl bk_audio_player bk_batt_monitor bk_bluetooth bk_camera bk_cli bk_common bk_countdown bk_display bk_dma2d bk_draw_osd bk_dual_screen_avi_player bk_dvp bk_event bk_factory_config bk_gsensor bk_httpc bk_https bk_init bk_jpeg_decoder bk_jpeg_encode bk_key_app bk_led_blink bk_libs bk_log bk_modem bk_motor bk_netif bk_network_provisioning bk_network_transfer bk_nfc bk_pan bk_peripheral bk_player_service bk_pm bk_ps bk_rtos bk_smart_config bk_startup bk_system bk_uid bk_usb bk_uvc bk_vfs bk_video_pipeline bk_video_player bk_video_recorder bk_voice_service bk_websocket bk_wifi bk_wifi_driver bt cm33 cmsis common compal compress console coredump cs2p2p driver easy_flash embeded_gcov eq_algorithm fatfs flashdb frame_array_stream g711_decoder g711_encoder g722_decoder g722_encoder hmac_sha_256 http i2s_stream image_convert include iperf json key key_handle littlefs lvgl lwip_intf_v2_1 media_service media_utils mix_algorithm mp3_decoder multimedia network_transfer onboard_dual_dmic_mic_stream onboard_mic_stream onboard_speaker_stream opus_dec opus_enc os os_source ota part_table partitions psa_mbedtls raw_stream release rsp_algorithm sbc_decoder sbc_encoder touch uac_mic_stream uac_speaker_stream uart_debug uart_stream unity utf8 vfs_stream video_engine wanson wanson_armino wav_decoder webclient wifi_transfer zlib[m
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap
+Executing action: set-target
+Running cmake in directory /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap
+Executing "cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DBEKEN_PLATFORM=1 -DARMINO_SOC=bk7258_ap -DCCACHE_ENABLE=0 /home/nick/armino/bk_solution_ai/projects/beken_genie"...
+Done
+Changing ARMINO_PATH environment variable to: /home/nick/armino/bk_avdk_smp
+/home/nick/armino/bk_avdk_smp/tools/build_tools/armino:366: DeprecationWarning: 'MultiCommand' is deprecated and will be removed in Click 9.0. Use 'Group' instead.
+  class CLI(click.MultiCommand):
+[1/965] armino ====> gen file /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/project_elf_src.c...
+[2/965] Generating linker script...
+[3/965] Generating _build/security.h
+DEBUG:root:parse csv_file=ppc.csv
+DEBUG:root:ppc.csv support prefered csv fields
+DEBUG:root:parse csv_file=gpio_dev.csv
+DEBUG:root:gpio_dev.csv support prefered csv fields
+DEBUG:root:Create _ppc.h
+DEBUG:root:Create tfm_hal_ppc.h
+DEBUG:root:parse csv_file=mpc.csv
+DEBUG:root:mpc.csv support prefered csv fields
+DEBUG:root:Create _mpc.h
+DEBUG:root:parse csv_file=security.csv
+DEBUG:root:security.csv missing Field sig_verify_en
+DEBUG:root:Create security.h
+DEBUG:root:parse csv_file=ota.csv
+DEBUG:root:Field encrypt of ota.csv not supported
+DEBUG:root:parse csv_file=security.csv
+DEBUG:root:security.csv missing Field sig_verify_en
+DEBUG:root:Create _ota.h
+DEBUG:root:Create _otp.h
+DEBUG:root:Create _otp.c
+DEBUG:root:parse csv_file=ota.csv
+DEBUG:root:Field encrypt of ota.csv not supported
+[4/965] Building C object CMakeFiles/app.elf.dir/project_elf_src.c.obj
+[5/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/bk_fdtable.c.obj
+[6/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/str_arch.c.obj
+[7/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/croutine.c.obj
+[8/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/platform_stub.c.obj
+[9/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_sched.c.obj
+[10/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_semaphore.c.obj
+[11/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_pthread_mutex.c.obj
+[12/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_pthread_cond.c.obj
+[13/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_unistd.c.obj
+[14/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_timer.c.obj
+[15/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/rtos_ext.c.obj
+[16/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/pthread_local_storage.c.obj
+[17/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_clock.c.obj
+[18/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_pthread.c.obj
+[19/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/portable/GCC/ARM_CM33_NTZ/non_secure/portasm.c.obj
+[20/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_utils.c.obj
+[21/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_pthread_barrier.c.obj
+[22/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/v10/rtos_debug.c.obj
+[23/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/list.c.obj
+[24/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/mem_arch.c.obj
+[25/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/system_cpu0.c.obj
+[26/965] Building C object armino/utf8/CMakeFiles/__armino_utf8.dir/conv_utf8.c.obj
+[27/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/posix/freertos_impl/source/FreeRTOS_POSIX_mqueue.c.obj
+[28/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/arm.c.obj
+[29/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/startup_cpu2.c.obj
+[30/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/system_cpu2.c.obj
+[31/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/system_cpu1.c.obj
+[32/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/event_groups.c.obj
+[33/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/smp.c.obj
+[34/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/fpb.c.obj
+[35/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/jump.c.obj
+[36/965] Building C object armino/bk_log/CMakeFiles/__armino_bk_log.dir/log.c.obj
+[37/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/startup_cpu0.c.obj
+[38/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_log.c.obj
+[39/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/dwt.c.obj
+[40/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/easyflash.c.obj
+[41/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/os/freertos/cpu.c.obj
+[42/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/bk_ef.c.obj
+[43/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/arch_delay.c.obj
+[44/965] Building C object armino/coredump/CMakeFiles/__armino_coredump.dir/cm_backtrace/cm_backtrace.c.obj
+[45/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/stack_base.c.obj
+[46/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_iap.c.obj
+[47/965] Building C object armino/base64/CMakeFiles/__armino_base64.dir/base_64.c.obj
+[48/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_utils.c.obj
+[49/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/portable/GCC/ARM_CM33_NTZ/non_secure/port.c.obj
+[50/965] Building C object armino/cmsis/CMakeFiles/__armino_cmsis.dir/CMSIS_5/Device/Beken/bk7236xx/Source/smp/startup_cpu1.c.obj
+[51/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_env_legacy_wl.c.obj
+[52/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/arch_interrupt.c.obj
+[53/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_env_legacy.c.obj
+[54/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/mpu.c.obj
+[55/965] Building C object armino/cm33/CMakeFiles/__armino_cm33.dir/trap_base_smp.c.obj
+[56/965] Building C object armino/lwip_intf_v2_1/CMakeFiles/__armino_lwip_intf_v2_1.dir/lwip-2.1.2/src/netif/ppp/chap-md5.c.obj
+[57/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/timers.c.obj
+[58/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/portable/MemMang/heap_4.c.obj
+[59/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/port/ef_port.c.obj
+[60/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/stream_buffer.c.obj
+[61/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/ccsbcs.c.obj
+[62/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/ffsystem.c.obj
+[63/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/queue.c.obj
+[64/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/osal/usb_osal_adaptor.c.obj
+[65/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/littlefs_adapter.c.obj
+[66/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/bk_partition.c.obj
+[67/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/bk_file_utils.c.obj
+[68/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/driver_udisk.c.obj
+[69/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/ffunicode.c.obj
+[70/965] Building C object armino/bk_rtos/CMakeFiles/__armino_bk_rtos.dir/freertos/v10/rtos_pub_smp.c.obj
+[71/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/cc936.c.obj
+[72/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/msc/usb_vfs.c.obj
+[73/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/driver/usb_driver.c.obj
+[74/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/disk_io.c.obj
+[75/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/bk_vfs.c.obj
+[76/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/bk_filesystem.c.obj
+[77/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/bk_usb_otg_manual_conversion.c.obj
+[78/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/test_fatfs.c.obj
+[79/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/core/usbd_core.c.obj
+[80/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/msc/usbh_msc.c.obj
+[81/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/bk_usbh_simulate_uart/usbh_ch34x.c.obj
+[82/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/core/usbh_core.c.obj
+[83/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/cdc/usbh_cdc_acm.c.obj
+[84/965] Building C object armino/easy_flash/CMakeFiles/__armino_easy_flash.dir/easy_flash_V4.X/src/ef_env.c.obj
+[85/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/example/usb_cdc_acm/bk_usb_cdc_modem.c.obj
+[86/965] Building C object armino/avdk_utils/CMakeFiles/__armino_avdk_utils.dir/src/avdk_crc.c.obj
+[87/965] Building C object armino/bk_vfs/CMakeFiles/__armino_bk_vfs.dir/fatfs_adapter.c.obj
+[88/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/video/usbh_video.c.obj
+[89/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_end.c.obj
+[90/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/msc/usbd_msc.c.obj
+[91/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/audio/usbh_audio.c.obj
+[92/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/example/usbh_hub_multiple_classes/bk_usbh_hub_multiple_classes_api.c.obj
+[93/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/class/hub/usbh_hub.c.obj
+[94/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_dstr.c.obj
+[95/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_cmd.c.obj
+[96/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/port/beken_musb/usb_dc_beken_musb_mhdrc.c.obj
+[97/965] Building C object armino/unity/CMakeFiles/__armino_unity.dir/extras/fixture/src/unity_fixture.c.obj
+[98/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/example/usb_cdc_acm/bk_cherry_usb_cdc_acm_api.c.obj
+[99/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_rem.c.obj
+[100/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/reset_reason/reset_reason.c.obj
+[101/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/common/driver.c.obj
+[102/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_file.c.obj
+[103/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_lit.c.obj
+[104/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_dbl.c.obj
+[105/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_date.c.obj
+[106/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_hashtable.c.obj
+[107/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_int.c.obj
+[108/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/CherryUSB/port/beken_musb/usb_hc_beken_musb.c.obj
+[109/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_str.c.obj
+[110/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_driver_common.c.obj
+[111/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_utils.c.obj
+[112/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_int_driver.c.obj
+[113/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pmu/aon_pmu_driver.c.obj
+[114/965] Building C object armino/bk_usb/CMakeFiles/__armino_bk_usb.dir/bk_usbh_simulate_uart/bk_usbh_simulate_uart_api.c.obj
+[115/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_psram_driver.c.obj
+[116/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_ps_driver.c.obj
+[117/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/common/dd.c.obj
+[118/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_driver.c.obj
+[119/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_video_driver.c.obj
+[120/965] Building C object armino/os_source/CMakeFiles/__armino_os_source.dir/freertos_smp_v2p0/FreeRTOS-Kernel/tasks.c.obj
+[121/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/saradc_notify.c.obj
+[122/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/icu/icu_driver.c.obj
+[123/965] Building C object armino/unity/CMakeFiles/__armino_unity.dir/src/unity.c.obj
+[124/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_clock_driver.c.obj
+[125/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/uart/uart_statis.c.obj
+[126/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_ctrl.c.obj
+[127/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/common/drv_model.c.obj
+[128/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_bt_driver.c.obj
+[129/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/icu/interrupt_base.c.obj
+[130/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/arg_rex.c.obj
+[131/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_touch_driver.c.obj
+[132/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_wifi_driver.c.obj
+[133/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_audio_driver.c.obj
+[134/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/saradc_example.c.obj
+[135/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/i2c/i2c_unified.c.obj
+[136/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/chip_support/chip_support.c.obj
+[137/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/wdt/wdt_driver.c.obj
+[138/965] Building C object armino/console/CMakeFiles/__armino_console.dir/argtable3/argtable3.c.obj
+[139/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/timer/timer_driver.c.obj
+[140/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_bypass.c.obj
+FAILED: armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_bypass.c.obj 
+/opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc -D__FILE__=\"middleware/driver/flash/flash_bypass.c\" -I/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/config -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/include -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/include/bk_private -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/include/bk_private/legacy -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/common -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/reset_reason -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/pwm -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/flash -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/uart -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/sys_ctrl -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/gpio -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/general_dma -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/icu -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/i2c -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/sdcard -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/saradc -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/pmu -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/mailbox -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/spinlock -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/touch -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/sbc -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/rtc -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/i2s -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/fft -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/chip_support -I/home/nick/armino/bk_avdk_smp/ap/middleware/compal/common_io/include -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/wdt -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/timer -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/scr -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/slcd -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/pwr_clk -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/h264 -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/yuv_buf -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/spi -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/jpeg_enc -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/bk7258_ap -I/home/nick/armino/bk_avdk_smp/ap/include -I/home/nick/armino/bk_avdk_smp/ap/include/modules/securityip -I/home/nick/armino/bk_avdk_smp/ap/include/modules/freetype -I/home/nick/armino/bk_avdk_smp/ap/include/modules/fdk_aac_enc -I/home/nick/armino/bk_avdk_smp/ap/include/components/avdk_utils -I/home/nick/armino/bk_avdk_smp/ap/components/bk_common/include -I/home/nick/armino/bk_avdk_smp/ap/middleware/soc/common/soc/include -I/home/nick/armino/bk_avdk_smp/ap/middleware/soc/common/hal/include -I/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions -I/home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/soc -I/home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/hal -I/home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap -I/home/nick/armino/bk_solution_ai/projects/beken_genie/ap/config/bk7258_ap -I/home/nick/armino/bk_solution_ai/projects/beken_genie/partitions -I/home/nick/armino/bk_avdk_smp/ap/middleware/boards/bk7258_ap/partitions -I/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/armino/partitions/_build -I/home/nick/armino/bk_avdk_smp/ap/components/release -I/home/nick/armino/bk_avdk_smp/ap/components/bk_startup/freertos -I/home/nick/armino/bk_avdk_smp/ap/components/easy_flash -I/home/nick/armino/bk_avdk_smp/ap/components/easy_flash/easy_flash_V4.X/inc -I/home/nick/armino/bk_avdk_smp/ap/components/easy_flash/easy_flash_V4.X/port -I/home/nick/armino/bk_avdk_smp/ap/components/base64 -I/home/nick/armino/bk_avdk_smp/ap/components/bk_init/include -I/home/nick/armino/bk_avdk_smp/ap/components/os_source/freertos_smp_v2p0/FreeRTOS-Kernel/include/freertos -I/home/nick/armino/bk_avdk_smp/ap/components/os_source/freertos_smp_v2p0/FreeRTOS-Kernel/include/additions -I/home/nick/armino/bk_avdk_smp/ap/components/os_source/freertos_smp_v2p0/FreeRTOS-Kernel/portable/GCC/ARM_CM33_NTZ/non_secure -I/home/nick/armino/bk_avdk_smp/ap/components/app -I/home/nick/armino/bk_avdk_smp/ap/components/bk_wifi/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_wifi/include/bk_private -I/home/nick/armino/bk_avdk_smp/ap/components/bk_netif/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_cli/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_cli/include/bk_private -I/home/nick/armino/bk_avdk_smp/ap/components/bk_cli -I/home/nick/armino/bk_avdk_smp/ap/components/utf8 -I/home/nick/armino/bk_avdk_smp/ap/middleware/arch/cm33/include -I/home/nick/armino/bk_avdk_smp/ap/middleware/arch/cm33/os/freertos -I/home/nick/armino/bk_avdk_smp/ap/middleware/arch/cm33 -I/home/nick/armino/bk_avdk_smp/ap/components/fatfs -I/home/nick/armino/bk_avdk_smp/ap/components/http -I/home/nick/armino/bk_solution_ai/projects/beken_genie/main -I/home/nick/armino/bk_avdk_smp/ap/components/adc_key -I/home/nick/armino/bk_avdk_smp/ap/components/key -I/home/nick/armino/bk_avdk_smp/ap/components/bk_websocket/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/freertos -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/freertos/posix/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/freertos/posix/include/private -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/freertos/posix/freertos_impl/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/freertos/posix/freertos_impl/include/portable -I/home/nick/armino/bk_avdk_smp/ap/components/cmsis/CMSIS_5/CMSIS/Core/Include -I/home/nick/armino/bk_avdk_smp/ap/components/cmsis/CMSIS_5/Device/Beken/bk7236xx/Include -I/home/nick/armino/bk_avdk_smp/ap/components/cmsis/CMSIS_5/Device/Beken/bk7236xx/Include/Template -I/home/nick/armino/bk_avdk_smp/ap/components/cmsis/CMSIS_5/Device/Beken/armstar -I/home/nick/armino/bk_avdk_smp/ap/components/bk_ps/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/common -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/core -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/osal -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/cdc -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/hid -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/msc -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/audio -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/video -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/hub -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/demo -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/driver -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/demo/beken/usb_device -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/demo/beken/usb_host -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/example/usbh_hub_multiple_classes -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/bk_usbh_simulate_uart -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/example/usb_cdc_acm -I/home/nick/armino/bk_avdk_smp/ap/components/unity/extras/fixture/src -I/home/nick/armino/bk_avdk_smp/ap/components/unity/src -I/home/nick/armino/bk_avdk_smp/ap/components/avdk_utils/include -I/home/nick/armino/bk_avdk_smp/ap/components/console/argtable3 -mcpu=cortex-m33+nodsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mcmse -DWIFI_BLE_COEXIST -DCONFIG_CMAKE=1 -DBK_MAC=1 -nostdlib -g -Os -nostdlib -Wall -Werror -Wno-address -Wno-array-bounds -Wno-format -Wno-unknown-pragmas -Wno-address-of-packed-member -Wno-deprecated-declarations -Wno-unused-value -Wno-unused-function -fno-builtin-printf -ffunction-sections -fsigned-char -fdata-sections -fno-strict-aliasing -ggdb -mcpu=cortex-m33+nodsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mcmse -fstack-protector -I/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/config -includesdkconfig.h -include/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/ram_regions.h -Wno-builtin-macro-redefined -std=gnu99 -Wno-old-style-declaration "-Wl, --gc-sections" -D_GNU_SOURCE -DAPP_VERSION=\"unknown\" -DLIB_HASH=\"41816a55bf53d8fe0b98acac07b58f04\" -DARMINO_SOC=bk7258_ap -DBEKEN_PLATFORM -DCONFIG_RELEASE_VERSION=1 -MD -MT armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_bypass.c.obj -MF armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_bypass.c.obj.d -o armino/driver/CMakeFiles/__armino_driver.dir/flash/flash_bypass.c.obj -c /home/nick/armino/bk_avdk_smp/ap/middleware/driver/flash/flash_bypass.c
+/home/nick/armino/bk_avdk_smp/ap/middleware/driver/flash/flash_bypass.c:18:1: error: ignoring attribute 'section (".iram")' because it conflicts with previous 'section (".itcm_sec_code")' [-Werror=attributes]
+   18 | {
+      | ^
+In file included from /home/nick/armino/bk_avdk_smp/ap/middleware/driver/flash/flash_bypass.c:4:
+/home/nick/armino/bk_avdk_smp/ap/middleware/driver/flash/flash_bypass.h:60:48: note: previous declaration here
+   60 | __attribute__((section(".itcm_sec_code"))) int flash_bypass_op_write(uint8_t *op_code, uint8_t *tx_buf, uint32_t tx_len);
+      |                                                ^~~~~~~~~~~~~~~~~~~~~
+cc1: all warnings being treated as errors
+[141/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/i2c/i2c_statis.c.obj
+[142/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/pm_ap_core.c.obj
+[143/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/sys_ctrl/sys_usb_driver.c.obj
+[144/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/i2c/sim_i2c_driver.c.obj
+[145/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/yuv_buf/yuv_buf_driver.c.obj
+[146/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/pwr_clk.c.obj
+[147/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/gpio/gpio_driver_base.c.obj
+[148/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/saradc/saradc_client.c.obj
+[149/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/hw_rotate/rott_driver.c.obj
+[150/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwr_clk/pm_ap_misc.c.obj
+[151/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/jpeg_dec/jpeg_dec_driver.c.obj
+[152/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/h264/h264_driver.c.obj
+[153/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/uart/printf.c.obj
+[154/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/lcd/lcd_qspi_driver.c.obj
+[155/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/uart/uart_driver.c.obj
+[156/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/lcd/lcd_spi_driver.c.obj
+[157/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/i2c/i2c_driver.c.obj
+[158/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/hw_scale/hw_scale_driver.c.obj
+FAILED: armino/driver/CMakeFiles/__armino_driver.dir/hw_scale/hw_scale_driver.c.obj 
+/opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc -D__FILE__=\"middleware/driver/hw_scale/hw_scale_driver.c\" -I/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/config -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/include -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/include/bk_private -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/include/bk_private/legacy -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/common -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/reset_reason -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/pwm -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/flash -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/uart -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/sys_ctrl -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/gpio -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/general_dma -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/icu -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/i2c -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/sdcard -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/saradc -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/pmu -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/mailbox -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/spinlock -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/touch -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/sbc -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/rtc -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/i2s -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/fft -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/chip_support -I/home/nick/armino/bk_avdk_smp/ap/middleware/compal/common_io/include -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/wdt -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/timer -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/scr -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/slcd -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/pwr_clk -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/h264 -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/yuv_buf -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/spi -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/jpeg_enc -I/home/nick/armino/bk_avdk_smp/ap/middleware/driver/bk7258_ap -I/home/nick/armino/bk_avdk_smp/ap/include -I/home/nick/armino/bk_avdk_smp/ap/include/modules/securityip -I/home/nick/armino/bk_avdk_smp/ap/include/modules/freetype -I/home/nick/armino/bk_avdk_smp/ap/include/modules/fdk_aac_enc -I/home/nick/armino/bk_avdk_smp/ap/include/components/avdk_utils -I/home/nick/armino/bk_avdk_smp/ap/components/bk_common/include -I/home/nick/armino/bk_avdk_smp/ap/middleware/soc/common/soc/include -I/home/nick/armino/bk_avdk_smp/ap/middleware/soc/common/hal/include -I/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions -I/home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/soc -I/home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap/hal -I/home/nick/armino/bk_avdk_smp/ap/middleware/soc/bk7258_ap -I/home/nick/armino/bk_solution_ai/projects/beken_genie/ap/config/bk7258_ap -I/home/nick/armino/bk_solution_ai/projects/beken_genie/partitions -I/home/nick/armino/bk_avdk_smp/ap/middleware/boards/bk7258_ap/partitions -I/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/armino/partitions/_build -I/home/nick/armino/bk_avdk_smp/ap/components/release -I/home/nick/armino/bk_avdk_smp/ap/components/bk_startup/freertos -I/home/nick/armino/bk_avdk_smp/ap/components/easy_flash -I/home/nick/armino/bk_avdk_smp/ap/components/easy_flash/easy_flash_V4.X/inc -I/home/nick/armino/bk_avdk_smp/ap/components/easy_flash/easy_flash_V4.X/port -I/home/nick/armino/bk_avdk_smp/ap/components/base64 -I/home/nick/armino/bk_avdk_smp/ap/components/bk_init/include -I/home/nick/armino/bk_avdk_smp/ap/components/os_source/freertos_smp_v2p0/FreeRTOS-Kernel/include/freertos -I/home/nick/armino/bk_avdk_smp/ap/components/os_source/freertos_smp_v2p0/FreeRTOS-Kernel/include/additions -I/home/nick/armino/bk_avdk_smp/ap/components/os_source/freertos_smp_v2p0/FreeRTOS-Kernel/portable/GCC/ARM_CM33_NTZ/non_secure -I/home/nick/armino/bk_avdk_smp/ap/components/app -I/home/nick/armino/bk_avdk_smp/ap/components/bk_wifi/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_wifi/include/bk_private -I/home/nick/armino/bk_avdk_smp/ap/components/bk_netif/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_cli/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_cli/include/bk_private -I/home/nick/armino/bk_avdk_smp/ap/components/bk_cli -I/home/nick/armino/bk_avdk_smp/ap/components/utf8 -I/home/nick/armino/bk_avdk_smp/ap/middleware/arch/cm33/include -I/home/nick/armino/bk_avdk_smp/ap/middleware/arch/cm33/os/freertos -I/home/nick/armino/bk_avdk_smp/ap/middleware/arch/cm33 -I/home/nick/armino/bk_avdk_smp/ap/components/fatfs -I/home/nick/armino/bk_avdk_smp/ap/components/http -I/home/nick/armino/bk_solution_ai/projects/beken_genie/main -I/home/nick/armino/bk_avdk_smp/ap/components/adc_key -I/home/nick/armino/bk_avdk_smp/ap/components/key -I/home/nick/armino/bk_avdk_smp/ap/components/bk_websocket/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/freertos -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/freertos/posix/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/freertos/posix/include/private -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/freertos/posix/freertos_impl/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_rtos/freertos/posix/freertos_impl/include/portable -I/home/nick/armino/bk_avdk_smp/ap/components/cmsis/CMSIS_5/CMSIS/Core/Include -I/home/nick/armino/bk_avdk_smp/ap/components/cmsis/CMSIS_5/Device/Beken/bk7236xx/Include -I/home/nick/armino/bk_avdk_smp/ap/components/cmsis/CMSIS_5/Device/Beken/bk7236xx/Include/Template -I/home/nick/armino/bk_avdk_smp/ap/components/cmsis/CMSIS_5/Device/Beken/armstar -I/home/nick/armino/bk_avdk_smp/ap/components/bk_ps/include -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/common -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/core -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/osal -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/cdc -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/hid -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/msc -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/audio -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/video -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/class/hub -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/demo -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/driver -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/demo/beken/usb_device -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/CherryUSB/demo/beken/usb_host -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/example/usbh_hub_multiple_classes -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/bk_usbh_simulate_uart -I/home/nick/armino/bk_avdk_smp/ap/components/bk_usb/example/usb_cdc_acm -I/home/nick/armino/bk_avdk_smp/ap/components/unity/extras/fixture/src -I/home/nick/armino/bk_avdk_smp/ap/components/unity/src -I/home/nick/armino/bk_avdk_smp/ap/components/avdk_utils/include -I/home/nick/armino/bk_avdk_smp/ap/components/console/argtable3 -mcpu=cortex-m33+nodsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mcmse -DWIFI_BLE_COEXIST -DCONFIG_CMAKE=1 -DBK_MAC=1 -nostdlib -g -Os -nostdlib -Wall -Werror -Wno-address -Wno-array-bounds -Wno-format -Wno-unknown-pragmas -Wno-address-of-packed-member -Wno-deprecated-declarations -Wno-unused-value -Wno-unused-function -fno-builtin-printf -ffunction-sections -fsigned-char -fdata-sections -fno-strict-aliasing -ggdb -mcpu=cortex-m33+nodsp -mfpu=fpv5-sp-d16 -mfloat-abi=hard -mcmse -fstack-protector -I/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap/config -includesdkconfig.h -include/home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/partitions/ram_regions.h -Wno-builtin-macro-redefined -std=gnu99 -Wno-old-style-declaration "-Wl, --gc-sections" -D_GNU_SOURCE -DAPP_VERSION=\"unknown\" -DLIB_HASH=\"41816a55bf53d8fe0b98acac07b58f04\" -DARMINO_SOC=bk7258_ap -DBEKEN_PLATFORM -DCONFIG_RELEASE_VERSION=1 -MD -MT armino/driver/CMakeFiles/__armino_driver.dir/hw_scale/hw_scale_driver.c.obj -MF armino/driver/CMakeFiles/__armino_driver.dir/hw_scale/hw_scale_driver.c.obj.d -o armino/driver/CMakeFiles/__armino_driver.dir/hw_scale/hw_scale_driver.c.obj -c /home/nick/armino/bk_avdk_smp/ap/middleware/driver/hw_scale/hw_scale_driver.c
+/home/nick/armino/bk_avdk_smp/ap/middleware/driver/hw_scale/hw_scale_driver.c: In function 'bk_hw_scale_int_enable':
+/home/nick/armino/bk_avdk_smp/ap/middleware/driver/hw_scale/hw_scale_driver.c:258:5: error: this 'else' clause does not guard... [-Werror=misleading-indentation]
+  258 |     else
+      |     ^~~~
+/home/nick/armino/bk_avdk_smp/ap/middleware/driver/hw_scale/hw_scale_driver.c:260:9: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'else'
+  260 |         return BK_OK;
+      |         ^~~~~~
+cc1: all warnings being treated as errors
+[159/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/pwm/v1px/pwm_driver.c.obj
+[160/965] Building C object armino/driver/CMakeFiles/__armino_driver.dir/general_dma/dma_driver.c.obj
+[161/965] Building C object armino/fatfs/CMakeFiles/__armino_fatfs.dir/ff.c.obj
+ninja: build stopped: subcommand failed.
+ninja failed with exit code 1
+Executing action: all (aliases: build)
+Running ninja in directory /home/nick/armino/bk_solution_ai/projects/beken_genie/build/bk7258/beken_genie/bk7258_ap
+Executing "ninja all"...
+make[2]: *** [/home/nick/armino/bk_avdk_smp/tools/build_tools/build_files/build_main.mk:139: bk7258_ap] Error 2
+make[2]: Leaving directory '/home/nick/armino/bk_avdk_smp/ap'
+make[1]: *** [tools/build_main.mk:128: bk7258_ap] Error 2
+make[1]: Leaving directory '/home/nick/armino/bk_avdk_smp'
+make: *** [/home/nick/armino/bk_avdk_smp/tools/build_tools/build_files/project_main.mk:29: bk7258] Error 2

@@ -1,0 +1,12 @@
+PREVIEW_TEST start: src=320x240 RGB565 -> dst=160x160 RGB565(BE-swapped), pool=3, frames=10
+frame=0 t1_cap_us=197 t2t3_conv_us=37 t4_mock_lcd_us=34 crc=0xfd8b0fa0 qbuf_ret=1
+frame=1 t1_cap_us=217 t2t3_conv_us=39 t4_mock_lcd_us=34 crc=0x728defa0 qbuf_ret=1
+frame=2 t1_cap_us=208 t2t3_conv_us=37 t4_mock_lcd_us=33 crc=0x7c0a2fa0 qbuf_ret=1
+frame=3 t1_cap_us=156 t2t3_conv_us=38 t4_mock_lcd_us=115 crc=0x7d810fa0 qbuf_ret=1
+frame=4 t1_cap_us=74 t2t3_conv_us=19 t4_mock_lcd_us=23 crc=0x5c43efa0 qbuf_ret=1
+frame=5 t1_cap_us=74 t2t3_conv_us=20 t4_mock_lcd_us=22 crc=0x56402fa0 qbuf_ret=1
+frame=6 t1_cap_us=71 t2t3_conv_us=20 t4_mock_lcd_us=22 crc=0x21b761c0 qbuf_ret=1
+frame=7 t1_cap_us=71 t2t3_conv_us=20 t4_mock_lcd_us=22 crc=0xce58bca0 qbuf_ret=1
+frame=8 t1_cap_us=73 t2t3_conv_us=18 t4_mock_lcd_us=22 crc=0x69fabca0 qbuf_ret=1
+frame=9 t1_cap_us=70 t2t3_conv_us=19 t4_mock_lcd_us=21 crc=0x88d1bca0 qbuf_ret=1
+SUMMARY: avg_cap_us=121.1 avg_conv_us=26.7 avg_mock_lcd_us=34.8 changed=9/9 returned=10/10 leaked=0
