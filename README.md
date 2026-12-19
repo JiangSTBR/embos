@@ -10,10 +10,15 @@
 ├── records/                 # 实测记录、版本锁定、烧录说明、W5 闭环与阻塞清单
 │   ├── version-lock.txt     # openVela 250 仓精确提交清单
 │   └── logs/                # 真实串口、模拟器、厂商编译与主机测试原始日志
+├── modules/                 # 团队成员独立工作目录与接口交接模板（避免合并冲突）
+│   ├── xushihao_kernel_xts/ # 许世浩：IRQ/Tick/Heap、稳定性与 xTS 必测回归
+│   ├── jiangboran_display/  # 姜博然：SPI + GC9D01 单屏显示（/dev/lcd0）与 T4
+│   └── lihongbo_camera/     # 李宏博：GC2145 DVP/V4L2 采集（/dev/video0）与 T1
 ├── patches/                 # 从 vendor/beken 分支 feature/g06-bk7258-p0-skeleton 导出的补丁包
 ├── preview_test/            # W5 160x160 测试图预览框架（RGB565 裁剪/缩放/字节序/QBUF 闭环）
 ├── skills/
 │   └── bk7258-boot-debug/   # 课程要求的可复用启动排障 Skill（含确定性检查脚本）
+├── CONTRIBUTING.md          # 团队分支、提交、AI 标注与联调合入规范
 └── *.docx / *.pptx / *.md   # 课程实验指导手册、分工方案与开题材料
 ```
 

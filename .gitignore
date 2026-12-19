@@ -39,3 +39,5 @@ Thumbs.db
 # Keep real evidence logs and exported patches tracked
 !records/logs/*.log
 !patches/*.patch
+!modules/**/logs/*.log
+!modules/**/patches/*.patch
