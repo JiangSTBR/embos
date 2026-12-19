@@ -1,0 +1,184 @@
+From ea2f407af9fc3fd1d057dccf185153d4ca5c9028 Mon Sep 17 00:00:00 2001
+From: elec <dunick349@gmail.com>
+Date: Sat, 19 Dec 2026 18:50:41 +0900
+Subject: [PATCH 2/2] =?UTF-8?q?[bk7258]=20=E8=A1=A5=E9=BD=90=20.data/.bss?=
+ =?UTF-8?q?=20=E5=88=9D=E5=A7=8B=E5=8C=96=E4=B8=8E=20Kconfig/CMake/defconf?=
+ =?UTF-8?q?ig=20=E9=AA=A8=E6=9E=B6?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ .../bk7258-devkit/configs/nsh/defconfig       | 13 +++++++
+ boards/bk7258/bk7258-devkit/include/board.h   | 16 ++++++++
+ chips/bk7258/CMakeLists.txt                   |  9 +++++
+ chips/bk7258/Kconfig                          | 23 +++++++++++
+ chips/bk7258/beken_head.S                     | 39 ++++++++++++++-----
+ 5 files changed, 90 insertions(+), 10 deletions(-)
+ create mode 100644 boards/bk7258/bk7258-devkit/configs/nsh/defconfig
+ create mode 100644 boards/bk7258/bk7258-devkit/include/board.h
+ create mode 100644 chips/bk7258/CMakeLists.txt
+ create mode 100644 chips/bk7258/Kconfig
+
+diff --git a/boards/bk7258/bk7258-devkit/configs/nsh/defconfig b/boards/bk7258/bk7258-devkit/configs/nsh/defconfig
+new file mode 100644
+index 0000000..82a5ddf
+--- /dev/null
++++ b/boards/bk7258/bk7258-devkit/configs/nsh/defconfig
+@@ -0,0 +1,13 @@
++# AI-assisted: BK7258 DevKit P0 最小 NSH defconfig 骨架（待许世浩补齐 IRQ/Tick/Heap 后联调）
++CONFIG_ARCH="arm"
++CONFIG_ARCH_ARM=y
++CONFIG_ARCH_ARMV8M=y
++CONFIG_ARCH_CHIP="bk7258"
++CONFIG_ARCH_CHIP_BK7258=y
++CONFIG_ARCH_CORTEXM33=y
++CONFIG_BOARD_CUSTOM=y
++CONFIG_BK7258_EARLY_SERIAL=y
++CONFIG_IDLETHREAD_STACKSIZE=2048
++CONFIG_SYSTEM_NSH=y
++CONFIG_NSH_CONSOLE=y
++CONFIG_NSH_BUILTIN_APPS=y
+diff --git a/boards/bk7258/bk7258-devkit/include/board.h b/boards/bk7258/bk7258-devkit/include/board.h
+new file mode 100644
+index 0000000..b12760b
+--- /dev/null
++++ b/boards/bk7258/bk7258-devkit/include/board.h
+@@ -0,0 +1,16 @@
++/* AI-assisted: BK7258 DevKit board.h 骨架（引脚与时钟待对照原理图实板核验） */
++#ifndef __VENDOR_BEKEN_BOARDS_BK7258_DEVKIT_INCLUDE_BOARD_H
++#define __VENDOR_BEKEN_BOARDS_BK7258_DEVKIT_INCLUDE_BOARD_H
++
++/* Console UART0 verified from factory boot log & bk7258.defconfig */
++#define BOARD_CONSOLE_UART       0
++#define BOARD_CONSOLE_BAUD       115200
++#define BOARD_CONSOLE_BITS       8
++#define BOARD_CONSOLE_PARITY     0
++#define BOARD_CONSOLE_STOPBITS   1
++
++/* Display target (P1 - owner: 姜博然; to be verified against schematic) */
++#define BOARD_LCD_WIDTH          160
++#define BOARD_LCD_HEIGHT         160
++
++#endif /* __VENDOR_BEKEN_BOARDS_BK7258_DEVKIT_INCLUDE_BOARD_H */
+diff --git a/chips/bk7258/CMakeLists.txt b/chips/bk7258/CMakeLists.txt
+new file mode 100644
+index 0000000..66a9fb1
+--- /dev/null
++++ b/chips/bk7258/CMakeLists.txt
+@@ -0,0 +1,9 @@
++# AI-assisted: BK7258 CMakeLists.txt 骨架（P0 最小启动文件）
++if(CONFIG_ARCH_CHIP_BK7258)
++  set(SRCS
++      beken_head.S
++      beken_lowputc.c
++      beken_start.c)
++
++  target_sources(arch PRIVATE ${SRCS})
++endif()
+diff --git a/chips/bk7258/Kconfig b/chips/bk7258/Kconfig
+new file mode 100644
+index 0000000..543bff5
+--- /dev/null
++++ b/chips/bk7258/Kconfig
+@@ -0,0 +1,23 @@
++# AI-assisted: BK7258 Kconfig 骨架（待接入 nuttx/arch/arm/Kconfig）
++config ARCH_CHIP_BK7258
++	bool "Beken BK7258"
++	select ARCH_CORTEXM33
++	select ARCH_HAVE_MPU
++	select ARCH_HAVE_FPU
++	select ARCH_HAVE_LOWVECTORS
++	---help---
++		Beken BK7258 dual-core/SMP Armv8-M (Cortex-M33) SoC.
++
++if ARCH_CHIP_BK7258
++
++config BK7258_SECURE
++	bool "Run in Secure state (SOC_ADDR_OFFSET = 0)"
++	default y
++	---help---
++		When enabled, peripheral/RAM base offset is 0x0; otherwise 0x10000000.
++
++config BK7258_EARLY_SERIAL
++	bool "Enable early UART0 A/B/C boot markers"
++	default y
++
++endif # ARCH_CHIP_BK7258
+diff --git a/chips/bk7258/beken_head.S b/chips/bk7258/beken_head.S
+index 42ce6b4..b955d0b 100644
+--- a/chips/bk7258/beken_head.S
++++ b/chips/bk7258/beken_head.S
+@@ -1,6 +1,6 @@
+ /****************************************************************************
+  * vendor/beken/chips/bk7258/beken_head.S
+- * AI-assisted: BK7258 Armv8-M 最小启动向量表（已移除 BK7236N 魔数），待真机验证
++ * AI-assisted: BK7258 Armv8-M 最小启动汇编（含 .data 拷贝、.bss 清零、A/B/C 打点），待真机验证
+  ****************************************************************************/
+ 
+ #include "chip.h"
+@@ -34,15 +34,12 @@ __Vectors:
+     vector_entry PendSV_Handler
+     vector_entry SysTick_Handler
+ 
+-    /* External IRQs (mapped via icu_map.h; default handlers stubbed for P0) */
++    /* External IRQs (mapped via icu_map.h; to be wired by IRQ owner) */
+     .rept BK7258_NR_IRQS
+     vector_entry Default_Handler
+     .endr
+ 
+-    /* NOTE: Intentionally NO BK7236N magic word (0x32374b42 / 0x004E3633).
+-     * TODO: verify BK7258 BootROM header/CRC requirements with beken_genie
+-     *       packaging tool before flashing.
+-     */
++    /* NOTE: Intentionally NO BK7236N magic word (0x32374b42 / 0x004E3633). */
+     .size __Vectors, . - __Vectors
+ 
+     .text
+@@ -52,17 +49,39 @@ __Vectors:
+ Reset_Handler:
+     cpsid i
+ 
+-    /* Early marker 'A': entered Reset_Handler */
++    /* Ensure MSP points to verified top of CP_RAM before PWR_MNG (0x2809f700) */
++    ldr  r0, =__StackTop
++    msr  msp, r0
++
++    /* Early marker 'A': entered Reset_Handler with MSP set */
+     movs r0, #'A'
+     bl   bk7258_early_putc
+ 
+-    /* TODO: initialize .data copy from Flash & zero .bss before calling C */
+-    ldr  sp, =__StackTop
++    /* Copy .data section from Flash (_eronly) to RAM (_sdata.._edata) */
++    ldr  r0, =_eronly
++    ldr  r1, =_sdata
++    ldr  r2, =_edata
++1:  cmp  r1, r2
++    bge  2f
++    ldr  r3, [r0], #4
++    str  r3, [r1], #4
++    b    1b
++2:
++
++    /* Zero .bss section (_sbss.._ebss) */
++    movs r0, #0
++    ldr  r1, =_sbss
++    ldr  r2, =_ebss
++3:  cmp  r1, r2
++    bge  4f
++    str  r0, [r1], #4
++    b    3b
++4:
+ 
+     /* Jump into C startup (emits 'B', 'C', then calls nx_start) */
+     bl   vela_start
+ 
+-1:  b    1b
++5:  b    5b
+     .size Reset_Handler, . - Reset_Handler
+ 
+     .macro def_irq_handler name
+-- 
+2.34.1
+

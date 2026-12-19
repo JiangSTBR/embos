@@ -1,0 +1,370 @@
+From ffa482e77da54c02cddf7eebb7fc01804b9d2711 Mon Sep 17 00:00:00 2001
+From: elec <dunick349@gmail.com>
+Date: Sat, 19 Dec 2026 18:43:56 +0900
+Subject: [PATCH 1/2] =?UTF-8?q?[bk7258]=20=E6=B7=BB=E5=8A=A0=E5=9F=BA?=
+ =?UTF-8?q?=E4=BA=8E=E5=8E=82=E5=95=86=20.map=20=E7=9A=84=20P0=20=E6=9C=80?=
+ =?UTF-8?q?=E5=B0=8F=E5=90=AF=E5=8A=A8=E9=AA=A8=E6=9E=B6=EF=BC=88A/B/C=20?=
+ =?UTF-8?q?=E6=97=A9=E6=9C=9F=E4=B8=B2=E5=8F=A3=EF=BC=89?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ boards/bk7258/bk7258-devkit/scripts/ld.script | 72 ++++++++++++++++
+ chips/bk7258/beken_head.S                     | 86 +++++++++++++++++++
+ chips/bk7258/beken_lowputc.c                  | 43 ++++++++++
+ chips/bk7258/beken_start.c                    | 31 +++++++
+ chips/bk7258/chip.h                           | 81 +++++++++++++++++
+ 5 files changed, 313 insertions(+)
+ create mode 100644 boards/bk7258/bk7258-devkit/scripts/ld.script
+ create mode 100644 chips/bk7258/beken_head.S
+ create mode 100644 chips/bk7258/beken_lowputc.c
+ create mode 100644 chips/bk7258/beken_start.c
+ create mode 100644 chips/bk7258/chip.h
+
+diff --git a/boards/bk7258/bk7258-devkit/scripts/ld.script b/boards/bk7258/bk7258-devkit/scripts/ld.script
+new file mode 100644
+index 0000000..ccae528
+--- /dev/null
++++ b/boards/bk7258/bk7258-devkit/scripts/ld.script
+@@ -0,0 +1,72 @@
++/****************************************************************************
++ * vendor/beken/boards/bk7258/bk7258-devkit/scripts/ld.script
++ * AI-assisted: 基于 beken_genie bk7258/app.map 实提地址编写（保护 Bootloader/RF/PWR_MNG/SWAP）
++ ****************************************************************************/
++
++OUTPUT_FORMAT("elf32-littlearm", "elf32-bigarm", "elf32-littlearm")
++ENTRY(Reset_Handler)
++
++/* Verified from beken_genie/build/bk7258/beken_genie/bk7258/app.map
++ * Protected Flash areas (NOT mapped here):
++ *   primary_bootloader : 0x00000000 (68K)
++ *   easyflash          : 0x007fa000 (8K)
++ *   easyflash_ap       : 0x007fc000 (8K)
++ *   sys_rf             : 0x007fe000 (4K)  <-- verified in factory boot log
++ *   sys_net            : 0x007ff000 (4K)
++ * Protected SRAM areas (NOT mapped here):
++ *   PWR_MNG            : 0x2809f700 (256B)
++ *   SWAP               : 0x2809f800 (2K)
++ */
++
++MEMORY
++{
++  FLASH (rx)  : ORIGIN = 0x02010000, LENGTH = 0x00150000
++  IRAM  (rx)  : ORIGIN = 0x0806ec00, LENGTH = 0x00030b00
++  RAM   (rwx) : ORIGIN = 0x2806ec00, LENGTH = 0x00030b00
++}
++
++__StackTop = ORIGIN(RAM) + LENGTH(RAM); /* 0x2809f700 */
++
++SECTIONS
++{
++  .vectors :
++  {
++    . = ALIGN(512);
++    __vector_table = .;
++    KEEP(*(.vectors))
++    . = ALIGN(512);
++  } > FLASH
++
++  .text :
++  {
++    . = ALIGN(4);
++    _stext = .;
++    *(.text .text.*)
++    *(.rodata .rodata.*)
++    . = ALIGN(4);
++    _etext = .;
++  } > FLASH
++
++  .data :
++  {
++    . = ALIGN(4);
++    _sdata = .;
++    *(.data .data.*)
++    . = ALIGN(4);
++    _edata = .;
++  } > RAM AT > FLASH
++
++  _eronly = LOADADDR(.data);
++
++  .bss :
++  {
++    . = ALIGN(4);
++    _sbss = .;
++    *(.bss .bss.*)
++    *(COMMON)
++    . = ALIGN(4);
++    _ebss = .;
++  } > RAM
++
++  ASSERT(_ebss < __StackTop, "ERROR: BSS overflows CP_RAM before PWR_MNG!")
++}
+diff --git a/chips/bk7258/beken_head.S b/chips/bk7258/beken_head.S
+new file mode 100644
+index 0000000..42ce6b4
+--- /dev/null
++++ b/chips/bk7258/beken_head.S
+@@ -0,0 +1,86 @@
++/****************************************************************************
++ * vendor/beken/chips/bk7258/beken_head.S
++ * AI-assisted: BK7258 Armv8-M 最小启动向量表（已移除 BK7236N 魔数），待真机验证
++ ****************************************************************************/
++
++#include "chip.h"
++
++    .syntax    unified
++    .arch      armv8-m.main
++    .thumb
++
++    .macro vector_entry handler
++    .long \handler + 1
++    .endm
++
++    .section .vectors, "a"
++    .align 9                       /* 512-byte alignment required by BK7258 .ld */
++    .globl __Vectors
++__Vectors:
++    .long __StackTop               /* Initial MSP (0x2809f700 on CP) */
++    vector_entry Reset_Handler
++    vector_entry NMI_Handler
++    vector_entry HardFault_Handler
++    vector_entry MemManage_Handler
++    vector_entry BusFault_Handler
++    vector_entry UsageFault_Handler
++    vector_entry SecureFault_Handler
++    .long 0
++    .long 0
++    .long 0
++    vector_entry SVC_Handler
++    vector_entry DebugMon_Handler
++    .long 0
++    vector_entry PendSV_Handler
++    vector_entry SysTick_Handler
++
++    /* External IRQs (mapped via icu_map.h; default handlers stubbed for P0) */
++    .rept BK7258_NR_IRQS
++    vector_entry Default_Handler
++    .endr
++
++    /* NOTE: Intentionally NO BK7236N magic word (0x32374b42 / 0x004E3633).
++     * TODO: verify BK7258 BootROM header/CRC requirements with beken_genie
++     *       packaging tool before flashing.
++     */
++    .size __Vectors, . - __Vectors
++
++    .text
++    .thumb_func
++    .globl Reset_Handler
++    .type Reset_Handler, %function
++Reset_Handler:
++    cpsid i
++
++    /* Early marker 'A': entered Reset_Handler */
++    movs r0, #'A'
++    bl   bk7258_early_putc
++
++    /* TODO: initialize .data copy from Flash & zero .bss before calling C */
++    ldr  sp, =__StackTop
++
++    /* Jump into C startup (emits 'B', 'C', then calls nx_start) */
++    bl   vela_start
++
++1:  b    1b
++    .size Reset_Handler, . - Reset_Handler
++
++    .macro def_irq_handler name
++    .align 1
++    .thumb_func
++    .weak \name
++    \name:
++    b .
++    .endm
++
++    def_irq_handler NMI_Handler
++    def_irq_handler HardFault_Handler
++    def_irq_handler MemManage_Handler
++    def_irq_handler BusFault_Handler
++    def_irq_handler UsageFault_Handler
++    def_irq_handler SecureFault_Handler
++    def_irq_handler SVC_Handler
++    def_irq_handler DebugMon_Handler
++    def_irq_handler PendSV_Handler
++    def_irq_handler SysTick_Handler
++    def_irq_handler Default_Handler
+diff --git a/chips/bk7258/beken_lowputc.c b/chips/bk7258/beken_lowputc.c
+new file mode 100644
+index 0000000..bf696d0
+--- /dev/null
++++ b/chips/bk7258/beken_lowputc.c
+@@ -0,0 +1,43 @@
++/****************************************************************************
++ * vendor/beken/chips/bk7258/beken_lowputc.c
++ * AI-assisted: BK7258 UART0 早期轮询输出（A/B/C 打点用，不依赖堆/任务/中断），待真机验证
++ ****************************************************************************/
++
++#include <stdint.h>
++#include "chip.h"
++
++#define getreg32(a)     (*(volatile uint32_t *)(a))
++#define putreg32(v, a)  (*(volatile uint32_t *)(a) = (v))
++
++/* Assumes Bootloader has already configured UART0 clocks & pins (115200 8N1).
++ * TODO: add explicit clock/pin/baud setup if Bootloader leaves UART0 disabled.
++ */
++
++void bk7258_early_putc(char ch)
++{
++  const uintptr_t status_reg = BK7258_UART0_REG_BASE +
++                               BK7258_UART_FIFO_STATUS_OFF;
++  const uintptr_t port_reg   = BK7258_UART0_REG_BASE +
++                               BK7258_UART_FIFO_PORT_OFF;
++  uint32_t guard = 100000;
++
++  while (((getreg32(status_reg) & BK7258_UART_FIFO_WR_READY) == 0) &&
++         (guard-- > 0))
++    {
++    }
++
++  putreg32((uint32_t)(uint8_t)ch, port_reg);
++}
++
++void bk7258_early_puts(const char *s)
++{
++  while (*s != '\0')
++    {
++      if (*s == '\n')
++        {
++          bk7258_early_putc('\r');
++        }
++
++      bk7258_early_putc(*s++);
++    }
++}
+diff --git a/chips/bk7258/beken_start.c b/chips/bk7258/beken_start.c
+new file mode 100644
+index 0000000..227b2a6
+--- /dev/null
++++ b/chips/bk7258/beken_start.c
+@@ -0,0 +1,31 @@
++/****************************************************************************
++ * vendor/beken/chips/bk7258/beken_start.c
++ * AI-assisted: BK7258 P0 最小启动入口（打点 B -> C -> nx_start），待真机验证
++ ****************************************************************************/
++
++#include <stdint.h>
++
++extern uintptr_t _ebss;
++extern void bk7258_early_putc(char ch);
++extern void bk7258_early_puts(const char *s);
++extern void nx_start(void);
++
++#ifndef CONFIG_IDLETHREAD_STACKSIZE
++#  define CONFIG_IDLETHREAD_STACKSIZE 2048
++#endif
++
++const uintptr_t g_idle_topstack = (uintptr_t)&_ebss +
++                                  CONFIG_IDLETHREAD_STACKSIZE;
++
++void vela_start(void)
++{
++  /* Early marker 'B': stack ready in C context */
++  bk7258_early_putc('B');
++
++  /* TODO: initialize clocks, NVIC/ICU IRQs, Timer0 SysTick, and heap */
++
++  /* Early marker 'C': right before nx_start() */
++  bk7258_early_puts("C\n");
++
++  nx_start();
++}
+diff --git a/chips/bk7258/chip.h b/chips/bk7258/chip.h
+new file mode 100644
+index 0000000..9ac8c04
+--- /dev/null
++++ b/chips/bk7258/chip.h
+@@ -0,0 +1,81 @@
++/****************************************************************************
++ * vendor/beken/chips/bk7258/chip.h
++ * AI-assisted: BK7258 P0 最小启动骨架（基址与 IRQ 均来自 release/v3.1.1.10 源码），已人工核对，待真机验证
++ ****************************************************************************/
++
++#ifndef __VENDOR_BEKEN_CHIPS_BK7258_CHIP_H
++#define __VENDOR_BEKEN_CHIPS_BK7258_CHIP_H
++
++#if !defined(__ASSEMBLY__) && !defined(__ASSEMBLER__)
++#include <stdint.h>
++#endif
++
++/* Secure / Non-Secure peripheral & RAM address offset (reg_base.h) */
++
++#define BK7258_S_NS_ADDR_DIFF       0x10000000
++#ifdef CONFIG_BK7258_SECURE
++#  define BK7258_ADDR_OFFSET        0x00000000
++#else
++#  define BK7258_ADDR_OFFSET        BK7258_S_NS_ADDR_DIFF
++#endif
++
++/* Memory bases verified from beken_genie bk7258/app.map & ram_regions.h */
++
++#define BK7258_FLASH_BASE           (0x02000000 + BK7258_ADDR_OFFSET)
++#define BK7258_CP_FLASH_ORIGIN      (0x02010000)
++#define BK7258_CP_FLASH_SIZE        (0x00150000)
++
++#define BK7258_SRAM0_BASE           (0x28000000 + BK7258_ADDR_OFFSET)
++#define BK7258_SRAM_CAPACITY        (0x000a0000) /* 640 KB */
++#define BK7258_CP_RAM_BASE          (0x2806ec00)
++#define BK7258_CP_RAM_SIZE          (0x00030b00)
++#define BK7258_PWR_MNG_BASE         (0x2809f700) /* 256 B reserved */
++#define BK7258_SWAP_BASE            (0x2809f800) /* 2 KB reserved */
++#define BK7258_PSRAM_BASE           (0x60000000 + BK7258_ADDR_OFFSET)
++
++/* Flash protection boundaries verified from partitions_gen.h & live boot log */
++
++#define BK7258_FLASH_BOOTLOADER_END 0x00011000
++#define BK7258_FLASH_EASYFLASH_BASE 0x007fa000
++#define BK7258_FLASH_SYS_RF_BASE    0x007fe000 /* 4 KB RF calibration - DO NOT ERASE */
++#define BK7258_FLASH_SYS_NET_BASE   0x007ff000
++
++/* Peripheral register bases (cp/include/soc/bk7258/reg_base.h) */
++
++#define BK7258_SYS_REG_BASE         (0x44010000 + BK7258_ADDR_OFFSET)
++#define BK7258_AON_PMU_REG_BASE     (0x44000000 + BK7258_ADDR_OFFSET)
++#define BK7258_TIMER0_REG_BASE      (0x44810000 + BK7258_ADDR_OFFSET)
++#define BK7258_TIMER1_REG_BASE      (0x45800000 + BK7258_ADDR_OFFSET)
++#define BK7258_UART0_REG_BASE       (0x44820000 + BK7258_ADDR_OFFSET)
++#define BK7258_UART1_REG_BASE       (0x45830000 + BK7258_ADDR_OFFSET)
++#define BK7258_UART2_REG_BASE       (0x45840000 + BK7258_ADDR_OFFSET)
++#define BK7258_MBOX0_REG_BASE       (0x41000000 + BK7258_ADDR_OFFSET)
++#define BK7258_MBOX1_REG_BASE       (0x41020000 + BK7258_ADDR_OFFSET)
++
++/* UART0 register offsets (cp/middleware/soc/bk7258/soc/uart_struct.h) */
++
++#define BK7258_UART_FIFO_STATUS_OFF 0x18       /* REG_0x06 */
++#define BK7258_UART_FIFO_PORT_OFF   0x1c       /* REG_0x07 */
++#define BK7258_UART_FIFO_WR_READY   (1u << 20) /* bit[20] */
++
++/* ICU interrupt numbers (cp/middleware/soc/bk7258/soc/icu_map.h) */
++
++#define BK7258_IRQ_DMA0_NSEC        0
++#define BK7258_IRQ_ENC_SEC          1
++#define BK7258_IRQ_ENC_NSEC         2
++#define BK7258_IRQ_TIMER0           3
++#define BK7258_IRQ_UART0            4
++#define BK7258_IRQ_PWM              5
++#define BK7258_IRQ_I2C0             6
++#define BK7258_IRQ_SPI0             7
++#define BK7258_IRQ_TIMER1           13
++#define BK7258_IRQ_I2C1             14
++#define BK7258_IRQ_UART1            15
++#define BK7258_IRQ_UART2            16
++#define BK7258_IRQ_SPI1             17
++#define BK7258_IRQ_LCD              27
++#define BK7258_IRQ_DMA2D            28
++
++#define BK7258_NR_IRQS              64 /* TODO: verify exact max IRQ count from SDK */
++
++#endif /* __VENDOR_BEKEN_CHIPS_BK7258_CHIP_H */
+-- 
+2.34.1
+
