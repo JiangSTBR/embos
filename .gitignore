@@ -1,0 +1,41 @@
+# Compiled binaries & build outputs
+preview_test/preview_test
+*.o
+*.a
+*.so
+*.elf
+*.bin
+*.hex
+*.map
+*.out
+*.img
+*.tar.*
+build/
+cmake_out/
+out/
+
+# Python / tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Editor / OS / Office temp files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Temporary files
+*.tmp
+.tmp_*
+
+# Keep real evidence logs and exported patches tracked
+!records/logs/*.log
+!patches/*.patch
